@@ -6,11 +6,13 @@ import xml.etree.ElementTree as ET
 import requests
 from openai import OpenAI
 
-# 模型配置：留空 LLM_BASE_URL 默认走 Gemini 原生接口（完美支持 AQ. 密钥）；
-# 以后想换 DeepSeek / OpenAI 时，在 Secrets 里填上 LLM_BASE_URL 和 LLM_MODEL 即可无缝切换
+# 模型配置：
+# - 留空 LLM_BASE_URL：默认走 Gemini 原生接口，并自动发现最新可用的 flash 模型
+# - 如需指定特定模型，可在 Secrets 中设置 LLM_MODEL
+# - 以后想换 DeepSeek / OpenAI 时，在 Secrets 里填上 LLM_BASE_URL 和 LLM_MODEL 即可
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "").strip()
 LLM_API_KEY = os.getenv("LLM_API_KEY", "").strip()
-LLM_MODEL = os.getenv("LLM_MODEL", "").strip() or "gemini-2.5-flash"
+LLM_MODEL = os.getenv("LLM_MODEL", "").strip()
 
 def load_files():
     with open("config/keywords.json", "r", encoding="utf-8") as f:
@@ -96,6 +98,36 @@ def fetch_biorxiv(days=7, limit=10):
         print("bioRxiv fetch error:", e)
     return results
 
+def get_available_gemini_models():
+    """自动查询当前 API Key 可用的 Gemini 模型，优先按最新版本排列 flash 模型"""
+    if LLM_MODEL:
+        return [LLM_MODEL]
+
+    url = "https://generativelanguage.googleapis.com/v1beta/models"
+    headers = {"x-goog-api-key": LLM_API_KEY}
+    r = requests.get(url, headers=headers, timeout=20)
+    r.raise_for_status()
+
+    excluded = ("image", "tts", "audio", "embedding", "veo", "imagen", "robotics", "computer-use")
+    flash_models, other_models = [], []
+
+    for m in r.json().get("models", []):
+        name = m.get("name", "").replace("models/", "")
+        methods = m.get("supportedGenerationMethods", [])
+        if "generateContent" not in methods or not name.startswith("gemini-"):
+            continue
+        if any(bad in name.lower() for bad in excluded):
+            continue
+        if "flash" in name.lower():
+            flash_models.append(name)
+        else:
+            other_models.append(name)
+
+    # 倒序排列：让版本号更高的模型排在前面，优先用 flash
+    flash_models.sort(reverse=True)
+    other_models.sort(reverse=True)
+    return flash_models + other_models
+
 def analyze_with_llm(candidates, research_brain, existing_papers, max_pick):
     existing_brief = [{"id": p["id"], "title": p["title"], "tags": p.get("tags", [])} for p in existing_papers[-30:]]
     prompt = f"""
@@ -126,23 +158,40 @@ def analyze_with_llm(candidates, research_brain, existing_papers, max_pick):
   ]
 }}
 """
-    # 默认走 Gemini 原生 REST 接口（完美兼容 AQ. 和 AIza 两种密钥）
+    # 默认走 Gemini 原生 REST 接口 + 自动选型与降级重试
     if not LLM_BASE_URL:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{LLM_MODEL}:generateContent"
+        models = get_available_gemini_models()
+        if not models:
+            raise RuntimeError("未查询到可用的 Gemini 模型，请检查 API Key 权限。")
+
         headers = {"Content-Type": "application/json", "x-goog-api-key": LLM_API_KEY}
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json"}
         }
-        r = requests.post(url, headers=headers, json=payload, timeout=60)
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
+        last_err = None
+        for model_name in models[:6]:
+            print(f"Trying Gemini model: {model_name}")
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
+            try:
+                r = requests.post(url, headers=headers, json=payload, timeout=60)
+                if r.status_code in (404, 429):
+                    print(f"Model {model_name} unavailable ({r.status_code}), trying next...")
+                    last_err = r.text
+                    continue
+                r.raise_for_status()
+                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                print(f"Success with model: {model_name}")
+                return json.loads(text)
+            except Exception as e:
+                print(f"Model {model_name} failed: {e}")
+                last_err = e
+        raise RuntimeError(f"所有候选 Gemini 模型均调用失败，最后错误: {last_err}")
 
-    # 如果用户自定义了 LLM_BASE_URL（如 DeepSeek / OpenAI），则走 OpenAI 兼容接口
+    # 自定义 LLM_BASE_URL（如 DeepSeek / OpenAI）时走 OpenAI 兼容接口
     client = OpenAI(api_key=LLM_API_KEY, base_url=LLM_BASE_URL)
     resp = client.chat.completions.create(
-        model=LLM_MODEL,
+        model=LLM_MODEL or "deepseek-chat",
         messages=[{"role": "user", "content": prompt}],
         response_format={"type": "json_object"}
     )
