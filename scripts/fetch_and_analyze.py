@@ -6,10 +6,11 @@ import xml.etree.ElementTree as ET
 import requests
 from openai import OpenAI
 
-# 1. 模型配置（支持一键切换 Gemini / DeepSeek / OpenAI 等任意兼容接口）
-LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai/")
-LLM_API_KEY = os.getenv("LLM_API_KEY")
-LLM_MODEL = os.getenv("LLM_MODEL", "gemini-2.5-flash")
+# 模型配置：留空 LLM_BASE_URL 默认走 Gemini 原生接口（完美支持 AQ. 密钥）；
+# 以后想换 DeepSeek / OpenAI 时，在 Secrets 里填上 LLM_BASE_URL 和 LLM_MODEL 即可无缝切换
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "").strip()
+LLM_API_KEY = os.getenv("LLM_API_KEY", "").strip()
+LLM_MODEL = os.getenv("LLM_MODEL", "gemini-2.5-flash").strip()
 
 def load_files():
     with open("config/keywords.json", "r", encoding="utf-8") as f:
@@ -96,7 +97,6 @@ def fetch_biorxiv(days=7, limit=10):
     return results
 
 def analyze_with_llm(candidates, research_brain, existing_papers, max_pick):
-    client = OpenAI(api_key=LLM_API_KEY, base_url=LLM_BASE_URL)
     existing_brief = [{"id": p["id"], "title": p["title"], "tags": p.get("tags", [])} for p in existing_papers[-30:]]
     prompt = f"""
 你是用户的专属科研助手。请阅读【用户研究档案】和【候选论文列表】，挑选出最值得关注的 {max_pick} 篇新论文（重点寻找能为模型提供生物现实依据或机制启发的论文）。
@@ -126,6 +126,21 @@ def analyze_with_llm(candidates, research_brain, existing_papers, max_pick):
   ]
 }}
 """
+    # 默认走 Gemini 原生 REST 接口（完美兼容 AQ. 和 AIza 两种密钥）
+    if not LLM_BASE_URL:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{LLM_MODEL}:generateContent"
+        headers = {"Content-Type": "application/json", "x-goog-api-key": LLM_API_KEY}
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseMimeType": "application/json"}
+        }
+        r = requests.post(url, headers=headers, json=payload, timeout=60)
+        r.raise_for_status()
+        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        return json.loads(text)
+
+    # 如果用户自定义了 LLM_BASE_URL（如 DeepSeek / OpenAI），则走 OpenAI 兼容接口
+    client = OpenAI(api_key=LLM_API_KEY, base_url=LLM_BASE_URL)
     resp = client.chat.completions.create(
         model=LLM_MODEL,
         messages=[{"role": "user", "content": prompt}],
