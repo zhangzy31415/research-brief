@@ -1,0 +1,38 @@
+{
+  "updated_at": "2026-12-20",
+  "papers": [
+    {
+      "id": "seed-bauerle-2018",
+      "title": "Self-organization of active particles by quorum sensing rules",
+      "authors": "Bäuerle et al.",
+      "year": 2018,
+      "venue": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-018-05675-7",
+      "date_added": "2026-12-20",
+      "score": 95,
+      "tags": ["Quorum Sensing", "实验依据"],
+      "summary": "在光控胶体颗粒实验中实现了基于局部密度的群体感应阈值减速规则，观察到团簇自组织。",
+      "connection": "你报告中引用的经典实验基准，可作为你二元模型从理论走向胶体/光控实验验证的对照。"
+    },
+    {
+      "id": "seed-duan-2023",
+      "title": "Dynamical Pattern Formation Emerges from Nonreciprocal Quorum Sensing",
+      "authors": "Duan et al.",
+      "year": 2023,
+      "venue": "Physical Review Letters",
+      "url": "https://doi.org/10.1103/PhysRevLett.131.148301",
+      "date_added": "2026-12-20",
+      "score": 94,
+      "tags": ["Non-reciprocal", "行波"],
+      "summary": "研究了二元混合物中的非互易群体感应，物种 A 遇 B 加速、B 遇 A 减速，涌现出行波条带。",
+      "connection": "与你少数投票规则下的行波/驻波现象直接呼应，可对比非互易性与延迟负反馈的机制差异。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "seed-bauerle-2018",
+      "target": "seed-duan-2023",
+      "label": "单组分 QS 到二元非互易 QS 的拓展"
+    }
+  ]
+}
