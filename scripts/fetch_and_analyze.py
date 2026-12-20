@@ -10,7 +10,7 @@ from openai import OpenAI
 # 以后想换 DeepSeek / OpenAI 时，在 Secrets 里填上 LLM_BASE_URL 和 LLM_MODEL 即可无缝切换
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "").strip()
 LLM_API_KEY = os.getenv("LLM_API_KEY", "").strip()
-LLM_MODEL = os.getenv("LLM_MODEL", "gemini-2.5-flash").strip()
+LLM_MODEL = os.getenv("LLM_MODEL", "").strip() or "gemini-2.5-flash"
 
 def load_files():
     with open("config/keywords.json", "r", encoding="utf-8") as f:
