@@ -1,0 +1,32 @@
+name: Daily Research Brief
+
+on:
+  schedule:
+    - cron: '0 0 * * *'   # 每天 UTC 00:00（北京时间/香港时间 08:00）
+  workflow_dispatch:       # 支持在 GitHub 页面手动点按钮立即测试
+
+permissions:
+  contents: write
+
+jobs:
+  update-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests openai
+      - name: Fetch and analyze papers
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: python scripts/fetch_and_analyze.py
+      - name: Commit updated papers.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/papers.json
+          git diff --staged --quiet || git commit -m "chore: daily research brief update"
+          git push
