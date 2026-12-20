@@ -10,7 +10,10 @@
       "url": "https://doi.org/10.1038/s41467-018-05675-7",
       "date_added": "2026-12-20",
       "score": 95,
-      "tags": ["Quorum Sensing", "实验依据"],
+      "tags": [
+        "Quorum Sensing",
+        "实验依据"
+      ],
       "summary": "在光控胶体颗粒实验中实现了基于局部密度的群体感应阈值减速规则，观察到团簇自组织。",
       "connection": "你报告中引用的经典实验基准，可作为你二元模型从理论走向胶体/光控实验验证的对照。"
     },
@@ -23,9 +26,80 @@
       "url": "https://doi.org/10.1103/PhysRevLett.131.148301",
       "date_added": "2026-12-20",
       "score": 94,
-      "tags": ["Non-reciprocal", "行波"],
+      "tags": [
+        "Non-reciprocal",
+        "行波"
+      ],
       "summary": "研究了二元混合物中的非互易群体感应，物种 A 遇 B 加速、B 遇 A 减速，涌现出行波条带。",
       "connection": "与你少数投票规则下的行波/驻波现象直接呼应，可对比非互易性与延迟负反馈的机制差异。"
+    },
+    {
+      "id": "W7167600492",
+      "title": "Swimming-limited aggregation of bacteria in liquid crystals",
+      "authors": "Guillaume Sintès et al.",
+      "year": 2027,
+      "venue": "Soft Matter",
+      "url": "https://doi.org/10.1039/d6sm00640j",
+      "date_added": "2026-12-20",
+      "score": 95,
+      "tags": [
+        "主动粒子聚集",
+        "生物实验依据",
+        "局部邻居感知"
+      ],
+      "summary": "该论文研究了液晶中大肠杆菌的游泳受限聚集，发现长链细菌由于个体间相对速度自组织而比单体游得更快。",
+      "connection": "该研究提供了真实的细菌活性物质局部邻居感知与接触触发的集聚动力学证据，其基于局部速度差和相互作用的链状自组织模型，可直接为二元活性布朗粒子（Binary ABP）系统中快慢粒子通过局部相遇频率导致的相分离与态选择机制提供生物物理现实依据。"
+    },
+    {
+      "id": "W7252882982",
+      "title": "Oxygen buffering by a heterotrophic partner expands the ecological niche of a methanogen in the absence of externally supplied organic carbon",
+      "authors": "Jie Xue et al.",
+      "year": 2026,
+      "venue": "The ISME Journal",
+      "url": "https://doi.org/10.1093/ismejo/wrag319",
+      "date_added": "2026-12-20",
+      "score": 89,
+      "tags": [
+        "微生物共培养",
+        "代谢适应",
+        "群体感应"
+      ],
+      "summary": "研究了异养伙伴通过氧气缓冲扩大产甲烷菌生态位的机制，展示了复杂微环境中微生物相互作用与代谢适应。",
+      "connection": "该双物种共培养系统中的氧气清除与局部微环境动态反馈，对应了非对称感知与环境浓度调节的物理机制，能够为模型中的局部响应规则（如基于局域组分变化的动态适应与延迟负反馈）提供微观生态学的真实生物学情境。"
+    },
+    {
+      "id": "W7212116536",
+      "title": "The effect of spherical confinement on the 2-TIPS of soft repulsive spherocylinders",
+      "authors": "Jaydeep Mandal et al.",
+      "year": 2027,
+      "venue": "Soft Matter",
+      "url": "https://doi.org/10.1039/d6sm00879h",
+      "date_added": "2026-12-20",
+      "score": 85,
+      "tags": [
+        "相分离",
+        "软物质物理",
+        "球形受限"
+      ],
+      "summary": "研究了球形表面受限下软排斥球柱体（SRS）系统中的双温度诱导相分离（2-TIPS），探讨了锚定条件对混合物相分离的影响。",
+      "connection": "研究展示的受限边界条件与活性/被动子系统之间的相分离机制，与Binary ABP中由碰撞率和停留时间不对称导致的局域成分偏离（Inspection Paradox）以及密度驱动的态选择具有高度互补的理论同构性。"
+    },
+    {
+      "id": "W7252816642",
+      "title": "Mechanotransduction in tumor-associated macrophages: linking extracellular matrix stiffness to immunosuppression and therapy resistance",
+      "authors": "Pratheesh Kumar Poyil et al.",
+      "year": 2026,
+      "venue": "Frontiers in Immunology",
+      "url": "https://doi.org/10.3389/fimmu.2026.2084571",
+      "date_added": "2026-12-20",
+      "score": 82,
+      "tags": [
+        "细胞力学转导",
+        "微环境响应",
+        "表型切换"
+      ],
+      "summary": "综述了肿瘤相关巨噬细胞中机械转导如何将细胞外基质刚度等物理力学微环境信号转化为内部免疫抑制与表型适应反应。",
+      "connection": "探讨了生物细胞如何通过机械力学及邻近物理触觉触发内部状态的表型切换，这为局部感知半径 R_d 内的物理接触触发及细胞群体的响应规则（如ΔC_d差值对适应性的响应）提供了细胞和组织层面的生物学启发。"
     }
   ],
   "edges": [
@@ -33,6 +107,26 @@
       "source": "seed-bauerle-2018",
       "target": "seed-duan-2023",
       "label": "单组分 QS 到二元非互易 QS 的拓展"
+    },
+    {
+      "source": "W7167600492",
+      "target": "seed-bauerle-2018",
+      "label": "补充了活性粒子在各向异性环境中基于局部速度差自组织的实验依据"
+    },
+    {
+      "source": "W7252882982",
+      "target": "seed-duan-2023",
+      "label": "两者均体现了非对称或多组分相互作用下的动态模式涌现"
+    },
+    {
+      "source": "W7212116536",
+      "target": "seed-bauerle-2018",
+      "label": "扩展了活性混合物相分离在不同几何受限条件下的物理规律"
+    },
+    {
+      "source": "W7252816642",
+      "target": "seed-bauerle-2018",
+      "label": "为活性粒子在物理和力学感知下的表型/状态切换提供了生物学对照"
     }
   ]
 }
