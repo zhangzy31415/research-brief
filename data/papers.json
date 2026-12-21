@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -100,6 +100,74 @@
       ],
       "summary": "综述了肿瘤相关巨噬细胞中机械转导如何将细胞外基质刚度等物理力学微环境信号转化为内部免疫抑制与表型适应反应。",
       "connection": "探讨了生物细胞如何通过机械力学及邻近物理触觉触发内部状态的表型切换，这为局部感知半径 R_d 内的物理接触触发及细胞群体的响应规则（如ΔC_d差值对适应性的响应）提供了细胞和组织层面的生物学启发。"
+    },
+    {
+      "id": "W7214007183",
+      "title": "Phase diagram morphology shapes droplet propulsion in chemical gradients",
+      "authors": "Stefan Köstler et al.",
+      "year": 2027,
+      "venue": "Soft Matter",
+      "url": "https://doi.org/10.1039/d6sm00922k",
+      "date_added": "2026-12-21",
+      "score": 92,
+      "tags": [
+        "相分离",
+        "软物质物理",
+        "化学梯度推进"
+      ],
+      "summary": "该论文研究了复杂环境中无表面活性剂时，微滴在化学梯度或相边界附近的自驱动机制与相图形态的关系。",
+      "connection": "与用户的Binary ABP系统中的相分离、局域密度差驱动及非对称相行为高度契合，可为局部响应规则中的驱动力分析提供物理理论支撑。"
+    },
+    {
+      "id": "W7241671266",
+      "title": "Nanotechnology and bacterial biofilms in sustainable agriculture: mechanisms, stress mitigation, and rhizosphere applications",
+      "authors": "Navendra Uniyal",
+      "year": 2026,
+      "venue": "Applied Environmental Biotechnology",
+      "url": "https://doi.org/10.26789/aeb.2026.01.005",
+      "date_added": "2026-12-21",
+      "score": 90,
+      "tags": [
+        "Quorum Sensing",
+        "生物实验依据",
+        "局部邻居感知"
+      ],
+      "summary": "该综述探讨了纳米材料如何与细菌生物膜、细胞外聚合物（EPS）及群体感应（QS）通路相互作用并影响其微环境。",
+      "connection": "直接对应用户档案中对“细菌群体感应、局部邻居感知与表型切换”的生物现实依据需求，为多数/少数投票模型提供真实微生物生态支撑。"
+    },
+    {
+      "id": "W7253000406",
+      "title": "A DNA-based autoinhibitory switch enables conditional receptor agonism",
+      "authors": "Meixia Wang et al.",
+      "year": 2026,
+      "venue": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-81217-w",
+      "date_added": "2026-12-21",
+      "score": 88,
+      "tags": [
+        "自抑制开关",
+        "分子自适应",
+        "受体激活"
+      ],
+      "summary": "开发了一种基于DNA的自抑制变构开关（DARS），通过核酸输入与杂交能量调控实现细胞表面受体活性的条件门控与动态响应。",
+      "connection": "其“自抑制-去抑制”及通过杂交能量调节激活阈值和动力学的逻辑，完美对应用户模型中的延迟负反馈与局部响应的阈值切换机制。"
+    },
+    {
+      "id": "W7225157018",
+      "title": "Magnetic nanoparticles for prevention and removal of biofilms: a narrative and systematic review",
+      "authors": "Mastoure Shirjandi et al.",
+      "year": 2027,
+      "venue": "Nanoscale Advances",
+      "url": "https://doi.org/10.1039/d6na00416d",
+      "date_added": "2026-12-21",
+      "score": 85,
+      "tags": [
+        "生物膜重排",
+        "磁响应重组",
+        "主动粒子聚集"
+      ],
+      "summary": "研究了磁性纳米粒子在复杂生物膜基质中的定向传输与重排，利用外场克服传输屏障并引发局部结构重组。",
+      "connection": "生物膜内部粒子的空间重排与动力学限制类似于Binary ABP中通过局部相遇频率导致的集体状态重组与输运受阻现象。"
     }
   ],
   "edges": [
@@ -127,6 +195,26 @@
       "source": "W7252816642",
       "target": "seed-bauerle-2018",
       "label": "为活性粒子在物理和力学感知下的表型/状态切换提供了生物学对照"
+    },
+    {
+      "source": "W7214007183",
+      "target": "W7212116536",
+      "label": "两者都探讨了受限或相变边界条件下的物质动力学行为"
+    },
+    {
+      "source": "W7241671266",
+      "target": "seed-bauerle-2018",
+      "label": "均涉及群体感应机制在活性系统或微生物群落中的具体表现"
+    },
+    {
+      "source": "W7253000406",
+      "target": "W7252816642",
+      "label": "两者都关注细胞微环境信号感知与分子/受体层面的状态切换响应"
+    },
+    {
+      "source": "W7225157018",
+      "target": "W7167600492",
+      "label": "均聚焦于密集生物基质或液晶中粒子/微生物的局域聚集与重排行为"
     }
   ]
 }
