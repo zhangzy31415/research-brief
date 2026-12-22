@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -168,6 +168,74 @@
       ],
       "summary": "研究了磁性纳米粒子在复杂生物膜基质中的定向传输与重排，利用外场克服传输屏障并引发局部结构重组。",
       "connection": "生物膜内部粒子的空间重排与动力学限制类似于Binary ABP中通过局部相遇频率导致的集体状态重组与输运受阻现象。"
+    },
+    {
+      "id": "W7253007037",
+      "title": "Laser-Induced Periodic Surface Structures Suppress E. coli Biofouling by Impairing Bacterial Surface Sensing",
+      "authors": "Liliana Papa et al.",
+      "year": 2026,
+      "venue": "ACS Applied Bio Materials",
+      "url": "https://doi.org/10.1021/acsabm.6c01728",
+      "date_added": "2026-12-22",
+      "score": 95,
+      "tags": [
+        "细菌表面感应",
+        "机械力转导",
+        "生物实验依据"
+      ],
+      "summary": "该论文研究了微纳表面结构如何通过削弱细菌表面感应（mechanosensing）来抑制大肠杆菌生物膜形成。",
+      "connection": "完美契合档案中‘局部邻居感知/接触触发 + 运动状态或表型切换’的生物真实场景，为二元活性布朗粒子（ABP）模型中的局部邻居密度感知与接触触发响应机制提供了直接的物理生物学实验依据。"
+    },
+    {
+      "id": "biorxiv-2026.12.12.773597",
+      "title": "Functional organization of RNA compartmentalization at the synapse",
+      "authors": "Florio, M. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.12.773597",
+      "date_added": "2026-12-22",
+      "score": 89,
+      "tags": [
+        "突触RNA区室化",
+        "局部蛋白质合成",
+        "空间斑图"
+      ],
+      "summary": "该论文揭示了突触处mRNA的共定位与区室化网络，支持功能相关蛋白质的协同局部翻译。",
+      "connection": "该现象对应了活性粒子系统中由局域非对称相互作用导致的微区聚集与成分偏离，为模型中的局部响应与组分分选（如局部快慢粒子比例失衡）提供了神经生物学层面的高分辨率斑图证据。"
+    },
+    {
+      "id": "biorxiv-2026.12.10.773136",
+      "title": "Adaptive metabolic and functional properties of individual-specific atrial regions favor long-term maintenance of atrial fibrillation",
+      "authors": "Couselo Seijas, M. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.10.773136",
+      "date_added": "2026-12-22",
+      "score": 86,
+      "tags": [
+        "心房纤颤",
+        "自适应代谢驱动区",
+        "生物振荡"
+      ],
+      "summary": "该论文研究了心脏中特定驱动区（drivers）的内在与自适应特征，阐明其维持持续性心房颤动的机制。",
+      "connection": "心房颤动中的驱动区动态维持类似于ABP模型中由延迟负反馈驱动的局域/全局振荡及驻波现象，可为探索生物组织中的集体振荡与波动力学提供宏观生理学启发。"
+    },
+    {
+      "id": "W7213242039",
+      "title": "Autonomic nervous system as a key modulator in stress-related inflammatory bowel disease: Mechanisms and therapeutic implications",
+      "authors": "Xin-Xin Hu et al.",
+      "year": 2027,
+      "venue": "World Journal of Gastroenterology",
+      "url": "https://doi.org/10.3748/wjg.123982",
+      "date_added": "2026-12-22",
+      "score": 83,
+      "tags": [
+        "自主神经系统",
+        "免疫响应",
+        "负反馈调节"
+      ],
+      "summary": "该论文综述了自主神经系统作为应激相关肠道炎症的关键调节因子，通过神经免疫信号影响屏障完整性。",
+      "connection": "神经-免疫调控回路中广泛存在类似‘延迟负反馈与阈值切换’的控制机制，可作为类比模型中迟滞动力学与系统全局状态选择的复杂生物学背景参考。"
     }
   ],
   "edges": [
@@ -215,6 +283,31 @@
       "source": "W7225157018",
       "target": "W7167600492",
       "label": "均聚焦于密集生物基质或液晶中粒子/微生物的局域聚集与重排行为"
+    },
+    {
+      "source": "W7253007037",
+      "target": "seed-bauerle-2018",
+      "label": "从群体感应拓展至机械表面感应"
+    },
+    {
+      "source": "W7253007037",
+      "target": "W7167600492",
+      "label": "补充了细菌在实体表面局部感知与聚集的物理机制"
+    },
+    {
+      "source": "biorxiv-2026.12.12.773597",
+      "target": "seed-duan-2023",
+      "label": "两者均涉及空间非对称与局域富集斑图的形成"
+    },
+    {
+      "source": "biorxiv-2026.12.10.773136",
+      "target": "seed-duan-2023",
+      "label": "相互印证了非线性自适应系统中的行波与振荡行为"
+    },
+    {
+      "source": "W7213242039",
+      "target": "W7252816642",
+      "label": "共同涉及微环境应激与细胞表型/状态的多尺度反馈切换"
     }
   ]
 }
