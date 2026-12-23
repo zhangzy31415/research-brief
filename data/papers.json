@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -236,6 +236,78 @@
       ],
       "summary": "该论文综述了自主神经系统作为应激相关肠道炎症的关键调节因子，通过神经免疫信号影响屏障完整性。",
       "connection": "神经-免疫调控回路中广泛存在类似‘延迟负反馈与阈值切换’的控制机制，可作为类比模型中迟滞动力学与系统全局状态选择的复杂生物学背景参考。"
+    },
+    {
+      "id": "W4410780554",
+      "title": "Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay",
+      "authors": "Nicole Kucharowski et al.",
+      "year": 2026,
+      "venue": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.aeh5044",
+      "date_added": "2026-12-23",
+      "score": 95,
+      "tags": [
+        "生物实验依据",
+        "膜接触位点",
+        "表型切换",
+        "细胞器互作"
+      ],
+      "summary": "揭示了果蝇胰岛素产生细胞中过氧化物酶体与高尔基体的膜接触位点及其组装因子（如 Pex19）如何调控囊泡膜脂质组成并介导神经肽与激素的分泌。",
+      "connection": "该研究为模型的“局部接触触发与表型/分泌状态切换”提供了高分辨率的细胞生物学现实依据。过氧化物酶体作为代谢与膜接触的枢纽，其通过局部接触调节囊泡输出的机制，对应了二元活性布朗粒子（ABP）中基于局部邻居感知（$R_d$）触发内部状态或输出响应的物理图像。"
+    },
+    {
+      "id": "W7119474624",
+      "title": "Interplay of activity and nonreciprocity in tracer dynamics: From violation of fluctuation-dissipation theorem to giant diffusion",
+      "authors": "Subhajit Paul et al.",
+      "year": 2026,
+      "venue": "APS Open Science",
+      "url": "https://doi.org/10.1103/8rtz-2f35",
+      "date_added": "2026-12-23",
+      "score": 92,
+      "tags": [
+        "非互易相互作用",
+        "记忆核",
+        "软物质物理",
+        "涨落耗散定理"
+      ],
+      "summary": "研究了非互易耦合下嵌入活性/被动粒子浴中的示踪粒子动力学，推导了包含非马尔可夫记忆核的广义朗之万方程，发现非互易性可导致扩散系数的共振增强和热耗散剧增。",
+      "connection": "直接对应用户模型中“非互易交互与记忆/适应性（如 $\\Delta C_{d,i}$ 差值模型）”的理论底层。模型中的快慢粒子非对称耦合与本研究中的非互易浴介导关联高度同构，为系统产生集体振荡和非平衡态相变提供了严格的统计物理支撑。"
+    },
+    {
+      "id": "biorxiv-2026.12.14.773881",
+      "title": "Convergent Neuromodulatory Signalling Through the α3 Na+/K+-ATPase Stabilises Motor Network Activity",
+      "authors": "Nisbet, S. J. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.14.773881",
+      "date_added": "2026-12-23",
+      "score": 89,
+      "tags": [
+        "神经网路",
+        "膜蛋白调控",
+        "负反馈调节",
+        "生物振荡"
+      ],
+      "summary": "发现脊髓运动网络中的神经调质通过靶向 $\\alpha_3$ 钠钾泵调控超慢后超极化（usAHP），从而稳定神经网络活动并抑制神经元放电。",
+      "connection": "为模型中的“延迟负反馈驱动局域/全局振荡”提供了极具价值的神经生物学对应。钠钾泵介导的慢后超极化充当了一种分子尺度的延迟负反馈开关，这与 ABP 模型中少数投票或适应性响应产生的周期性振荡（$T \\propto \\sqrt{R_d}$）在机制上有异曲同工之妙。"
+    },
+    {
+      "id": "biorxiv-2026.12.14.772600",
+      "title": "TGFB Signalling Controls Murine Renal Patterning and Nephrogenesis Via Cell Adhesion Molecule 1",
+      "authors": "Qubisi, S. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.14.772600",
+      "date_added": "2026-12-23",
+      "score": 87,
+      "tags": [
+        "细胞黏附分子",
+        "微环境响应",
+        "TGFB信号通路",
+        "形态发生"
+      ],
+      "summary": "揭示了间充质与上皮祖细胞交互中，TGFB 信号通路通过下游细胞黏附分子 CADM1 控制肾脏发育中的模式形成与间质-上皮转化（MET）。",
+      "connection": "为群体相分离及空间斑图形成提供了组织发育层面的生物学实例。CADM1 介导的细胞间黏附与识别类似于模型中的局域感知半径 $R_d$ 内的粒子密度探测，直接影响细胞群体表型的空间选择与斑图演化。"
     }
   ],
   "edges": [
@@ -308,6 +380,46 @@
       "source": "W7213242039",
       "target": "W7252816642",
       "label": "共同涉及微环境应激与细胞表型/状态的多尺度反馈切换"
+    },
+    {
+      "source": "W4410780554",
+      "target": "seed-bauerle-2018",
+      "label": "两者均体现了局部接触/邻居感知触发宏观集体或功能响应的机制"
+    },
+    {
+      "source": "W4410780554",
+      "target": "biorxiv-2026.12.12.773597",
+      "label": "共同涉及亚细胞尺度的局部区室化与空间斑图维持"
+    },
+    {
+      "source": "W7119474624",
+      "target": "seed-duan-2023",
+      "label": "均探讨了非互易性对活性系统动力学与非平衡态斑图的影响"
+    },
+    {
+      "source": "W7119474624",
+      "target": "W7214007183",
+      "label": "两者的非平衡输运与相分离机制互为补充"
+    },
+    {
+      "source": "biorxiv-2026.12.14.773881",
+      "target": "biorxiv-2026.12.10.773136",
+      "label": "均涉及生物系统中的自适应代谢与节律/振荡维持"
+    },
+    {
+      "source": "biorxiv-2026.12.14.773881",
+      "target": "W7213242039",
+      "label": "探讨了膜蛋白与神经/微环境负反馈调节的生理后果"
+    },
+    {
+      "source": "biorxiv-2026.12.14.772600",
+      "target": "W7252816642",
+      "label": "均关注细胞微环境力学或黏附分子在表型切换中的作用"
+    },
+    {
+      "source": "biorxiv-2026.12.14.772600",
+      "target": "W7212116536",
+      "label": "微环境组分与细胞黏附共同塑造了空间相分离结构"
     }
   ]
 }
