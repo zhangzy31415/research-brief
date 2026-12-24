@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -308,6 +308,77 @@
       ],
       "summary": "揭示了间充质与上皮祖细胞交互中，TGFB 信号通路通过下游细胞黏附分子 CADM1 控制肾脏发育中的模式形成与间质-上皮转化（MET）。",
       "connection": "为群体相分离及空间斑图形成提供了组织发育层面的生物学实例。CADM1 介导的细胞间黏附与识别类似于模型中的局域感知半径 $R_d$ 内的粒子密度探测，直接影响细胞群体表型的空间选择与斑图演化。"
+    },
+    {
+      "id": "W7116737857",
+      "title": "An engineered multi-step differentiation program in Escherichia coli for self-organized spatial patterning",
+      "authors": "Erica Boni et al.",
+      "year": 2026,
+      "venue": "eLife",
+      "url": "https://doi.org/10.7554/elife.110624.3",
+      "date_added": "2026-12-24",
+      "score": 95,
+      "tags": [
+        "合成生物学",
+        "空间斑图",
+        "群感效应",
+        "生物实验依据"
+      ],
+      "summary": "该研究在大肠杆菌中工程化实现了多步分化程序，通过对称性破缺和群体感应（QS）自发形成空间斑图。",
+      "connection": "完美对应了用户模型中的局部邻居感知与群体感应（Quorum Sensing）规则。其实验中由发送者与接收者构成的局部互动以及自激活自分泌机制，可为Binary ABP模型中的多数/少数投票及态选择提供直接的合成生物学验证与现实依据。"
+    },
+    {
+      "id": "biorxiv-2026.12.16.774508",
+      "title": "Exometabolomics-transcriptomics reveals plant transporter-exudate associations",
+      "authors": "Niu, F. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.16.774508",
+      "date_added": "2026-12-24",
+      "score": 90,
+      "tags": [
+        "根际外泌体",
+        "代谢重编程",
+        "局部环境感知",
+        "生物实验依据"
+      ],
+      "summary": "通过整合外代谢组学与转录组学，揭示了植物如何通过应激诱导的代谢重编程及选择性外泌来主动塑造根际微环境化学特性。",
+      "connection": "根际外泌体的释放本质上是一种基于局部微环境胁迫的细胞群体响应，其代谢产物分布构成了局部化学梯度。这与用户模型中粒子通过感知局部浓度偏离（C_{d,i}）并触发状态改变的机制高度契合，为植物-微生物交互中的局部响应提供了现实依据。"
+    },
+    {
+      "id": "biorxiv-2026.12.02.770803",
+      "title": "Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups",
+      "authors": "Fremont, A. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.02.770803",
+      "date_added": "2026-12-24",
+      "score": 88,
+      "tags": [
+        "根际化学位点",
+        "微生物组装",
+        "核心与特异性外泌物"
+      ],
+      "summary": "通过对多种作物根系外泌体进行液相色谱-质谱联用分析，证明了核心与特异性外泌物定义了微生物群落组装的化学位点。",
+      "connection": "该研究展示了局部化学组分（核心与特异性代谢物）如何作为空间信号指引周围生物群落的非均匀组装。这可以直接启发Binary ABP模型中快慢粒子比例差（ΔC_{d,i}）导致的局部响应与空间自组织行为。"
+    },
+    {
+      "id": "biorxiv-2026.12.11.772805",
+      "title": "A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion",
+      "authors": "Nabti, I. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.11.772805",
+      "date_added": "2026-12-24",
+      "score": 85,
+      "tags": [
+        "溶酶体-线粒体轴",
+        "钙离子信号",
+        "细胞运动控制",
+        "负反馈调节"
+      ],
+      "summary": "发现了一个溶酶体到线粒体的钙信号轴，通过钙依赖性调节Miro-驱动蛋白机制来控制线粒体定位与细胞侵袭。",
+      "connection": "细胞内局部钙离子的累积与释放构成了一种细胞器层面的局域记忆与动态适应反馈环路。这与用户模型中的延迟负反馈驱动、局域振荡及基于时间窗口变化的适应性响应机制具有极高的物理与生物学机制同构性。"
     }
   ],
   "edges": [
@@ -420,6 +491,41 @@
       "source": "biorxiv-2026.12.14.772600",
       "target": "W7212116536",
       "label": "微环境组分与细胞黏附共同塑造了空间相分离结构"
+    },
+    {
+      "source": "W7116737857",
+      "target": "seed-bauerle-2018",
+      "label": "均基于群体感应规则实现自组织空间斑图"
+    },
+    {
+      "source": "W7116737857",
+      "target": "seed-duan-2023",
+      "label": "为非互易群体感应导致的动态斑图提供实验对应"
+    },
+    {
+      "source": "biorxiv-2026.12.16.774508",
+      "target": "W7167600492",
+      "label": "关联主动粒子聚集与局部化学微环境的交互"
+    },
+    {
+      "source": "biorxiv-2026.12.16.774508",
+      "target": "W7241671266",
+      "label": "对应细菌表面感应与局部微环境响应"
+    },
+    {
+      "source": "biorxiv-2026.12.02.770803",
+      "target": "W7252882982",
+      "label": "共同体现了代谢产物对微环境生态位扩展的作用"
+    },
+    {
+      "source": "biorxiv-2026.12.11.772805",
+      "target": "biorxiv-2026.12.14.773881",
+      "label": "均涉及跨细胞器/膜蛋白的负反馈与活性调控"
+    },
+    {
+      "source": "biorxiv-2026.12.11.772805",
+      "target": "W7213242039",
+      "label": "对应微环境胁迫下的负反馈调节机制"
     }
   ]
 }
