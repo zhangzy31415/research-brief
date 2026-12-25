@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -379,6 +379,60 @@
       ],
       "summary": "发现了一个溶酶体到线粒体的钙信号轴，通过钙依赖性调节Miro-驱动蛋白机制来控制线粒体定位与细胞侵袭。",
       "connection": "细胞内局部钙离子的累积与释放构成了一种细胞器层面的局域记忆与动态适应反馈环路。这与用户模型中的延迟负反馈驱动、局域振荡及基于时间窗口变化的适应性响应机制具有极高的物理与生物学机制同构性。"
+    },
+    {
+      "id": "W4416129277",
+      "title": "Structural mechanism of prestin–membrane mechanotransduction",
+      "authors": "Navid Bavi et al.",
+      "year": 2026,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.2614181123",
+      "date_added": "2026-12-25",
+      "score": 95,
+      "tags": [
+        "膜力学转导",
+        "压电马达",
+        "构象转换",
+        "生物实验依据"
+      ],
+      "summary": "揭示了哺乳动物膜蛋白 prestin 在膜厚度变化下进行“Sensor Up”到“Sensor Down”构象转换的结构机制，实现了电驱动与膜力学的双向耦合。",
+      "connection": "该论文为二元活性布朗粒子（ABP）系统中的局部状态切换、受体激活及力学微环境响应提供了顶级的分子生物学实验依据。蛋白根据膜局部厚度（类似于局部邻居密度或相分离微环境）自主调整构象，对应了用户模型中由局部感知驱动表型或状态切换的物理机制。"
+    },
+    {
+      "id": "W7161729965",
+      "title": "Collective dynamics of active matter with orientation-weighted alignment",
+      "authors": "Bohdan Dobosh et al.",
+      "year": 2026,
+      "venue": "Physical review. E",
+      "url": "https://doi.org/10.1103/66b8-qrxr",
+      "date_added": "2026-12-25",
+      "score": 92,
+      "tags": [
+        "主动粒子",
+        "几何依赖对齐",
+        "集体动力学",
+        "相分离"
+      ],
+      "summary": "研究了具有速度/方向依赖对齐规则的主动粒子智能体模型，发现短-range的几何依赖交互可以生成相干翻转、晶体学局域序及非平衡集体动态。",
+      "connection": "该研究采用的基于局部几何和相遇邻居的对齐规则，与用户的 Binary ABP 模型中基于多数/少数投票以及局部感知半径 R_d 内比例 C_d 的响应规则高度契合，能够直接指导非平衡态下集群振荡与斑图形成的理论推演。"
+    },
+    {
+      "id": "W7164824814",
+      "title": "Controlling defects and probing dynamics in active nematics with deep reinforcement learning",
+      "authors": "Russ Islam et al.",
+      "year": 2026,
+      "venue": "Physical Review Research",
+      "url": "https://doi.org/10.1103/21r8-ncjj",
+      "date_added": "2026-12-25",
+      "score": 88,
+      "tags": [
+        "活性向列相",
+        "拓扑缺陷",
+        "深度强化学习",
+        "空间斑图"
+      ],
+      "summary": "利用深度强化学习对活性向列相中的拓扑缺陷进行最小时间位置控制，展示了局部活性模式如何驱动缺陷在复杂约束几何中定向运动。",
+      "connection": "论文中的局部活性图案驱动与缺陷控制机制，可以启发用户的 ΔC_{d,i} 差值模型与负反馈驱动的周期振荡和行波传播。在受限空间或非均匀局部环境下的相干斑图调控，与活性粒子体系的斑图涌现具有相通的物理内涵。"
     }
   ],
   "edges": [
@@ -526,6 +580,36 @@
       "source": "biorxiv-2026.12.11.772805",
       "target": "W7213242039",
       "label": "对应微环境胁迫下的负反馈调节机制"
+    },
+    {
+      "source": "W4416129277",
+      "target": "W7252816642",
+      "label": "两者均涉及机械力转导与微环境响应"
+    },
+    {
+      "source": "W4416129277",
+      "target": "W7253000406",
+      "label": "互为分子自适应与自抑制开关的生物学对应"
+    },
+    {
+      "source": "W7161729965",
+      "target": "seed-bauerle-2018",
+      "label": "共同探讨群感规则下的自组织动力学"
+    },
+    {
+      "source": "W7161729965",
+      "target": "W7119474624",
+      "label": "均通过微观粒子相互作用推演宏观非平衡集体态"
+    },
+    {
+      "source": "W7164824814",
+      "target": "seed-duan-2023",
+      "label": "均涉及活性系统中的非均匀斑图与行波动态"
+    },
+    {
+      "source": "W7164824814",
+      "target": "W7116737857",
+      "label": "探讨空间斑图的主动调控与生成规律"
     }
   ]
 }
