@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -433,6 +433,78 @@
       ],
       "summary": "利用深度强化学习对活性向列相中的拓扑缺陷进行最小时间位置控制，展示了局部活性模式如何驱动缺陷在复杂约束几何中定向运动。",
       "connection": "论文中的局部活性图案驱动与缺陷控制机制，可以启发用户的 ΔC_{d,i} 差值模型与负反馈驱动的周期振荡和行波传播。在受限空间或非均匀局部环境下的相干斑图调控，与活性粒子体系的斑图涌现具有相通的物理内涵。"
+    },
+    {
+      "id": "biorxiv-2026.12.18.775248",
+      "title": "Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF",
+      "authors": "Michrowska, A. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.18.775248",
+      "date_added": "2026-12-26",
+      "score": 95,
+      "tags": [
+        "细胞力学转导",
+        "构象转换",
+        "生物自适应",
+        "负反馈调节"
+      ],
+      "summary": "揭示了G-actin结合如何通过变构效应直接抑制MRTF-A转录因子向DNA的招募，阐明了细胞骨架动力学与基因表达之间的直接偶联机制。",
+      "connection": "完美契合Binary ABP模型中的局部响应规则与自适应反馈。G-actin作为局域机械/浓度状态的直接感受器，通过构象转换调控下游表型，为模型中基于局部邻居感知触发状态切换提供了顶级的分子生物学机制启发。"
+    },
+    {
+      "id": "biorxiv-2026.12.18.775384",
+      "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense",
+      "authors": "Buyukyoruk, M. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.18.775384",
+      "date_added": "2026-12-26",
+      "score": 92,
+      "tags": [
+        "生物实验依据",
+        "膜定位与去极化",
+        "局部邻居感知",
+        "表型切换"
+      ],
+      "summary": "发现RNA模板化基因合成能够产生跨膜活性效应子，通过偶联膜定位与去极化驱动细胞死亡，实现针对群体生存危机的防御。",
+      "connection": "该研究展示了细胞通过‘膜定位/局部感知’触发集体命运决定的物理-生物学闭环，非常契合Binary ABP中快慢粒子局部比例变化引起相态选择或系统崩溃的阈值效应。"
+    },
+    {
+      "id": "W7162330701",
+      "title": "Stress-induced DNA methylome plasticity and transcriptional reprogramming in Staphylococcus aureus",
+      "authors": "Luke B. Jones et al.",
+      "year": 2026,
+      "venue": "Microbiology Spectrum",
+      "url": "https://doi.org/10.1128/spectrum.02728-26",
+      "date_added": "2026-12-26",
+      "score": 89,
+      "tags": [
+        "生物实验依据",
+        "局部环境感知",
+        "应激自适应",
+        "表型切换"
+      ],
+      "summary": "通过整合全基因组纳米孔测序与转录组数据，揭示了金黄色葡萄球菌在临床应激下的DNA甲基化可塑性与转录重编程机制。",
+      "connection": "为模型中的‘记忆与适应性响应’（如基于C_d差值模型的历史趋势感知）提供了细菌真实生理层面的依据，说明微生物能够基于动态环境梯度自主调整代谢和状态。"
+    },
+    {
+      "id": "biorxiv-2026.12.17.773390",
+      "title": "Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5",
+      "authors": "Colarusso, A. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.17.773390",
+      "date_added": "2026-12-26",
+      "score": 87,
+      "tags": [
+        "空间斑图",
+        "膜锚定与释放",
+        "细胞区室化",
+        "局部响应规则"
+      ],
+      "summary": "发现激酶CDKL5无序尾部的外显子架构和可变剪接能够对其空间区室化及膜锚定进行精确编程，实现快速亚细胞定位响应。",
+      "connection": "启发了Binary ABP中粒子基于局部浓度或相态变化进行快速亚细胞/空间迁移的动态规则，为微环境触发的细胞空间重新定位提供了精妙的结构支撑。"
     }
   ],
   "edges": [
@@ -610,6 +682,46 @@
       "source": "W7164824814",
       "target": "W7116737857",
       "label": "探讨空间斑图的主动调控与生成规律"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775248",
+      "target": "seed-bauerle-2018",
+      "label": "为群体感应与局部状态切换提供分子级反馈机制"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775248",
+      "target": "W4416129277",
+      "label": "共同探讨了细胞微环境与机械力转导的构象机制"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775384",
+      "target": "W7167600492",
+      "label": "两者均涉及基于局部空间邻居感知的细胞行为与生死抉择"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775384",
+      "target": "seed-duan-2023",
+      "label": "为非互易相互作用及细胞群体中的剧烈状态转变提供了生物现实依据"
+    },
+    {
+      "source": "W7162330701",
+      "target": "seed-bauerle-2018",
+      "label": "丰富了微生物在应对外界群体及环境压力时的表型适应策略"
+    },
+    {
+      "source": "W7162330701",
+      "target": "W7241671266",
+      "label": "共同关联了细菌生物膜在应激环境下的局部感知调节"
+    },
+    {
+      "source": "biorxiv-2026.12.17.773390",
+      "target": "biorxiv-2026.12.12.773597",
+      "label": "均探讨了细胞内部空间区室化与动态定位的调控规律"
+    },
+    {
+      "source": "biorxiv-2026.12.17.773390",
+      "target": "W7253000406",
+      "label": "提供了类似于自抑制开关与局部动态释放的分子机制"
     }
   ]
 }
