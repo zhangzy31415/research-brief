@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -505,6 +505,78 @@
       ],
       "summary": "发现激酶CDKL5无序尾部的外显子架构和可变剪接能够对其空间区室化及膜锚定进行精确编程，实现快速亚细胞定位响应。",
       "connection": "启发了Binary ABP中粒子基于局部浓度或相态变化进行快速亚细胞/空间迁移的动态规则，为微环境触发的细胞空间重新定位提供了精妙的结构支撑。"
+    },
+    {
+      "id": "W7204146608",
+      "title": "An Overview of Mammalian Lipid Droplet Biology: From Molecular Mechanisms to Detection",
+      "authors": "Yue Jin et al.",
+      "year": 2027,
+      "venue": "Biocell",
+      "url": "https://doi.org/10.32604/biocell.2026.086244",
+      "date_added": "2026-12-27",
+      "score": 95,
+      "tags": [
+        "生物实验依据",
+        "细胞器互作",
+        "局部邻居感知",
+        "表型切换"
+      ],
+      "summary": "该综述系统总结了哺乳动物脂滴（LDs）作为动态细胞器的生物学功能，重点阐述了其在内质网的生物发生、蛋白质分类以及与线粒体、溶酶体等细胞器的动态功能偶联和交叉对话。",
+      "connection": "脂滴与线粒体/溶酶体的动态偶联和微环境交叉对话，完美对应了二元活性布朗粒子（Binary ABP）系统中通过局部邻居感知触发状态切换的物理机制。它为模型中的局域相互作用和代谢/表型切换提供了真实的细胞器生物学依据。"
+    },
+    {
+      "id": "biorxiv-2026.12.18.775001",
+      "title": "A regulated torsinA-CLCC1 interaction is critical for NPC biogenesis in neurons",
+      "authors": "Cruz, V. E. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.18.775001",
+      "date_added": "2026-12-27",
+      "score": 92,
+      "tags": [
+        "膜力学转导",
+        "局部响应规则",
+        "空间斑图",
+        "生物实验依据"
+      ],
+      "summary": "该研究通过邻近标记和交联质谱发现torsinA与CLCC1在核膜融合中存在直接的受体-蛋白相互作用，并证明该特定界面的调控对于核孔复合体（NPC）的生物发生至关重要。",
+      "connection": "核孔复合体生物发生中的膜融合与局部蛋白相互作用，为二元 ABP 模型中基于局域邻居密度的“多数/少数投票”或接触触发反应提供了极佳的亚细胞级空间组装现实依据。"
+    },
+    {
+      "id": "biorxiv-2026.12.17.775045",
+      "title": "Evolutionary diversification of the phycoerythrin-I-associated linker facilitates cyanobacterial light adaptation",
+      "authors": "Ogawa, T. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.17.775045",
+      "date_added": "2026-12-27",
+      "score": 90,
+      "tags": [
+        "生物实验依据",
+        "环境感知",
+        "表型切换",
+        "空间斑图"
+      ],
+      "summary": "该研究通过对蓝藻进行比较基因组学与光捕获复合物分析，揭示了连接蛋白（如 CpeC）在基因复制后获得跨光谱连接新功能，从而驱动蓝藻适应多样化光环境的演化机制。",
+      "connection": "蓝藻通过改造内部连接蛋白以适应外部光环境变化的演化机制，为二元 ABP 模型中快/慢粒子比例对局部环境变化的自适应感知及表型切换提供了群落适应性的宏观生物学范例。"
+    },
+    {
+      "id": "biorxiv-2026.12.18.775094",
+      "title": "Metformin-mediated AMPK activation improves cardiac function in the failing heart by inhibiting O-GlcNAcylation",
+      "authors": "Dontaine, J. et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.18.775094",
+      "date_added": "2026-12-27",
+      "score": 88,
+      "tags": [
+        "生物振荡",
+        "负反馈调节",
+        "代谢适应",
+        "表型切换"
+      ],
+      "summary": "该研究表明 AMPK 激活剂二甲双胍通过抑制蛋白质 O-GlcNAcylation 不仅能预防还能逆转心肌肥厚，显著改善衰竭心脏的功能，并揭示了多条相关的糖基化修饰靶标蛋白。",
+      "connection": "AMPK 激活所驱动的抑制反馈通路与心脏功能的改善，对应了二元 ABP 模型中依赖延迟负反馈调节产生系统动态平衡或防止失控振荡的动力学控制原理。"
     }
   ],
   "edges": [
@@ -722,6 +794,46 @@
       "source": "biorxiv-2026.12.17.773390",
       "target": "W7253000406",
       "label": "提供了类似于自抑制开关与局部动态释放的分子机制"
+    },
+    {
+      "source": "W7204146608",
+      "target": "W4410780554",
+      "label": "两者均涉及细胞器互作与表型切换机制"
+    },
+    {
+      "source": "W7204146608",
+      "target": "biorxiv-2026.12.11.772805",
+      "label": "共同对应细胞内区室间的空间相互作用与信号传导"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775001",
+      "target": "W4416129277",
+      "label": "均探讨了生物膜界面的力学转导与构象重组"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775001",
+      "target": "biorxiv-2026.12.17.773390",
+      "label": "对应膜锚定与局部空间区室化的构象调控规则"
+    },
+    {
+      "source": "biorxiv-2026.12.17.775045",
+      "target": "W7116737857",
+      "label": "均展现了微生物系统通过组分重构实现空间或功能自适应"
+    },
+    {
+      "source": "biorxiv-2026.12.17.775045",
+      "target": "seed-bauerle-2018",
+      "label": "为群体感应与光/环境适应规则提供微生物学平行对照"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775094",
+      "target": "W7213242039",
+      "label": "均涉及病理与应激状态下的负反馈调节与系统重塑"
+    },
+    {
+      "source": "biorxiv-2026.12.18.775094",
+      "target": "biorxiv-2026.12.10.773136",
+      "label": "共同指向心肌/组织代谢自适应驱动与生物振荡稳定性"
     }
   ]
 }
