@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -577,6 +577,78 @@
       ],
       "summary": "该研究表明 AMPK 激活剂二甲双胍通过抑制蛋白质 O-GlcNAcylation 不仅能预防还能逆转心肌肥厚，显著改善衰竭心脏的功能，并揭示了多条相关的糖基化修饰靶标蛋白。",
       "connection": "AMPK 激活所驱动的抑制反馈通路与心脏功能的改善，对应了二元 ABP 模型中依赖延迟负反馈调节产生系统动态平衡或防止失控振荡的动力学控制原理。"
+    },
+    {
+      "id": "W7240240867",
+      "title": "Mesenchymal Stem Cell-Derived Extracellular Vesicles (MSC-EVs) in Cancer: Drivers of Pro- and Antitumour Activity",
+      "authors": "Marta Kot et al.",
+      "year": 2027,
+      "venue": "Oncology Research Featuring Preclinical and Clinical Cancer Therapeutics",
+      "url": "https://doi.org/10.32604/or.2026.090334",
+      "date_added": "2026-12-28",
+      "score": 92,
+      "tags": [
+        "细胞外囊泡",
+        "微环境响应",
+        "表型切换",
+        "生物实验依据"
+      ],
+      "summary": "该综述系统总结了间充质干细胞来源的细胞外囊泡（MSC-EVs）在肿瘤微环境中的双向调控作用，强调其由组织源性和局部微环境条件决定的促肿瘤与抑肿瘤双重表型切换机制。",
+      "connection": "与二元活性布朗粒子（Binary ABP）的局部感知及表型切换高度契合。肿瘤微环境中EVs介导的细胞间通讯类似于局部快/慢粒子比例失衡触发的细胞行为响应，为模型的“局部邻居感知-群体响应”规则提供了现实的生物细胞间通讯与微环境适应证据。"
+    },
+    {
+      "id": "W7254546937",
+      "title": "Attraction Basin‐Based Consistency Generative Model Redefines Chemical Space Exploration in Target‐Specific Drug Discovery",
+      "authors": "Mingyang Wang et al.",
+      "year": 2026,
+      "venue": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.79466",
+      "date_added": "2026-12-28",
+      "score": 89,
+      "tags": [
+        "吸引盆动力学",
+        "一致性生成模型",
+        "空间探索",
+        "系统状态映射"
+      ],
+      "summary": "提出了一种基于吸引盆的一致性生成模型（ABCD），通过多对一的映射机制将多样化的化学中间态直接推导至目标优化构象，彻底改变了靶向药物发现中的空间探索方式。",
+      "connection": "其构建的“吸引盆（Attraction Basin）”与二元ABP模型中由局部浓度差（ΔC_d）或多数/少数投票驱动的态选择、吸收态动力学在数学和概念上异曲同工。为复杂非平衡系统在局部扰动下向特定稳定吸引子收敛的机制提供了算法与动力学启发。"
+    },
+    {
+      "id": "W7251737772",
+      "title": "Alginate-coated gauze loaded with Ceiba pentandra leaf extract: a multifunctional approach for advanced wound healing applications",
+      "authors": "Suriyakanthan Menaga et al.",
+      "year": 2027,
+      "venue": "RSC Advances",
+      "url": "https://doi.org/10.1039/d6ra07437e",
+      "date_added": "2026-12-28",
+      "score": 85,
+      "tags": [
+        "多功能敷料",
+        "微环境渗出物管理",
+        "细胞行为响应",
+        "生物实验依据"
+      ],
+      "summary": "开发了一种负载天然植物提取物的藻酸盐复合创面敷料，证明了其在管理局部渗出物、调节氧化应激及促进细胞划痕迁移方面的优异生物学性能。",
+      "connection": "敷料对伤口局部微环境渗出物（Exudate）的动态吸收与响应机制，对应了ABP系统中个体在感知半径内对局部环境组分变化的实时响应。这为模型中的局部密度感知与扩散过滤反馈提供了宏观生物材料学层面的实验对照参考。"
+    },
+    {
+      "id": "W7215124481",
+      "title": "Cation-substituted spinel ferrite nanoparticles obtained by coprecipitation: Feasibility for biomedicine",
+      "authors": "Ilona S. Smolkova et al.",
+      "year": 2026,
+      "venue": "Journal of Alloys and Compounds",
+      "url": "https://doi.org/10.1016/j.jallcom.2026.193333",
+      "date_added": "2026-12-28",
+      "score": 81,
+      "tags": [
+        "尖晶石铁氧体",
+        "表面无序度",
+        "纳米粒子自组装",
+        "结构-性能关系"
+      ],
+      "summary": "通过共沉淀法合成了多种阳离子取代的尖晶石铁氧体纳米粒子，揭示了低水平阳离子取代如何诱导表面无序度增加以及对磁热性能的调控规律。",
+      "connection": "纳米粒子表面阳离子替代导致的无序度变化与局部构象重排，可类比为活性粒子系统中由于组分不对称（快慢粒子比例波动）引起的表面或局域界面性质改变。为硬软物质物理中活性纳米系统的自组装与局部相互作用提供了物理化学蓝本。"
     }
   ],
   "edges": [
@@ -834,6 +906,46 @@
       "source": "biorxiv-2026.12.18.775094",
       "target": "biorxiv-2026.12.10.773136",
       "label": "共同指向心肌/组织代谢自适应驱动与生物振荡稳定性"
+    },
+    {
+      "source": "W7240240867",
+      "target": "W7252816642",
+      "label": "两者均研究微环境力学与生化信号对细胞表型切换的影响"
+    },
+    {
+      "source": "W7240240867",
+      "target": "W4410780554",
+      "label": "都探讨了细胞间及细胞器间通过特定囊泡介导的动态响应机制"
+    },
+    {
+      "source": "W7254546937",
+      "target": "W7164824814",
+      "label": "两者均涉及复杂活性系统或高维空间中拓扑/吸引子状态的控制与探测"
+    },
+    {
+      "source": "W7254546937",
+      "target": "W7119474624",
+      "label": "都关注系统从非平衡态或历史中间态向特定吸引盆演化的动态过程"
+    },
+    {
+      "source": "W7251737772",
+      "target": "biorxiv-2026.12.16.774508",
+      "label": "两者均涉及微环境化学组分与外泌/渗出物质的局部感知与响应"
+    },
+    {
+      "source": "W7251737772",
+      "target": "W7241671266",
+      "label": "都探讨了基质材料对微生物或细胞表面局部感应与应激调控的影响"
+    },
+    {
+      "source": "W7215124481",
+      "target": "W7212116536",
+      "label": "两者均研究受限或特定组分调控下的软物质/纳米粒子相变与结构行为"
+    },
+    {
+      "source": "W7215124481",
+      "target": "W7225157018",
+      "label": "都利用磁性或纳米粒子在局域相互作用下的协同效应进行靶向重组"
     }
   ]
 }
