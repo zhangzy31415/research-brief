@@ -1,11 +1,50 @@
 {
-  "keywords": [
-    "active brownian particles quorum sensing",
-    "motility-induced phase separation binary",
-    "bacterial motility switching local density",
-    "contact-dependent reversal myxococcus",
-    "collective oscillation adaptive sensing cells",
-    "non-reciprocal active matter"
-  ],
-  "max_papers_per_day": 4
+  "max_papers_per_day": 5,
+  "unpinned_retention_days": 14,
+  "quotas": {
+    "active_matter": 2,
+    "soft_matter_other": 1,
+    "biophysics": 1,
+    "physics_hotspots": 1
+  },
+  "keyword_groups": {
+    "active_matter": [
+      "active matter",
+      "active brownian particles",
+      "motility-induced phase separation",
+      "MIPS",
+      "quorum sensing active",
+      "non-reciprocal active matter",
+      "binary active mixture",
+      "collective oscillation active",
+      "traveling wave active matter"
+    ],
+    "soft_matter_other": [
+      "phase separation soft matter",
+      "pattern formation non-equilibrium",
+      "non-reciprocal phase transition",
+      "binary mixture phase separation",
+      "colloidal self-assembly topological defects"
+    ],
+    "biophysics": [
+      "quorum sensing collective behavior physics",
+      "bacterial collective oscillation pattern formation",
+      "active cell migration phase separation",
+      "mechanobiology collective wave"
+    ],
+    "physics_hotspots": [
+      "non-equilibrium statistical physics",
+      "topological defects skyrmion dynamics",
+      "non-reciprocal condensed matter",
+      "emergent collective phenomena physics"
+    ]
+  },
+  "clusters": [
+    "Active Matter & ABP",
+    "MIPS & Phase Separation",
+    "Quorum Sensing & Non-Reciprocal",
+    "Waves, Oscillations & Patterns",
+    "Biophysics (Phys-Relevant)",
+    "Other Physics Hotspots"
+  ]
 }
