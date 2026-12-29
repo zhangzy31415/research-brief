@@ -7,5 +7,12 @@
       "ABP",
       "MIPS"
     ]
+  },
+  "seed-duan-2023": {
+    "cluster": "未分类",
+    "tags": [
+      "Non-reciprocal",
+      "行波"
+    ]
   }
 }
