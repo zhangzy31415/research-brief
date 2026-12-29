@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -649,6 +649,106 @@
       ],
       "summary": "通过共沉淀法合成了多种阳离子取代的尖晶石铁氧体纳米粒子，揭示了低水平阳离子取代如何诱导表面无序度增加以及对磁热性能的调控规律。",
       "connection": "纳米粒子表面阳离子替代导致的无序度变化与局部构象重排，可类比为活性粒子系统中由于组分不对称（快慢粒子比例波动）引起的表面或局域界面性质改变。为硬软物质物理中活性纳米系统的自组装与局部相互作用提供了物理化学蓝本。"
+    },
+    {
+      "id": "2612.37063v1",
+      "title": "Topological Consequences of Symmetry-based Scalar Heterogeneity in Polar Active Matter",
+      "authors": "Chung Wing Chan et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.37063v1",
+      "date_added": "2026-12-29",
+      "category": "active_matter",
+      "cluster": "Active Matter & ABP",
+      "score": 96,
+      "tags": [
+        "极性活性物质",
+        "标量异质性",
+        "拓扑缺陷",
+        "对称性破缺"
+      ],
+      "summary": "研究了局部对齐强度呈空间异质性的极性活性物质，发现标量景观能够不依赖局部方向导向而组织集体运动，并在无边界锚定时产生荷中性的±1极化缺陷四极矩。",
+      "connection": "直接对应用户研究档案中利用空间异质性与局部响应规则调控活性粒子集体动力学、相分离与斑图选择的思想，为其体系提供了拓扑层面的理论启发。"
+    },
+    {
+      "id": "2612.34792v1",
+      "title": "Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter",
+      "authors": "Uddhav Venkatesh et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.34792v1",
+      "date_added": "2026-12-29",
+      "category": "active_matter",
+      "cluster": "Quorum Sensing & Non-Reciprocal",
+      "score": 94,
+      "tags": [
+        "非平衡热力学",
+        "非互易活性物质",
+        "化学耦合",
+        "细致平衡"
+      ],
+      "summary": "构建了一个由化学燃料驱动、包含催化酶转化底物与产物的热力学一致连续统模型，在长波长极限下退化为非互易双场理论，定量关联了非互易耦合与耗散。",
+      "connection": "为用户档案中基于局部感知与相互作用的非互易动力学（如Quorum Sensing和非互易竞争）提供了严格的化学热力学微观基础和耗散分析框架。"
+    },
+    {
+      "id": "2507.16763v2",
+      "title": "Generalized non-reciprocal phase transitions in multipopulation systems",
+      "authors": "Cheyne Weis et al.",
+      "year": 2025,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2507.16763v2",
+      "date_added": "2026-12-29",
+      "category": "soft_matter_other",
+      "cluster": "Quorum Sensing & Non-Reciprocal",
+      "score": 95,
+      "tags": [
+        "非互易相变",
+        "多组分系统",
+        "对称性与拓扑",
+        "振荡与手性相"
+      ],
+      "summary": "探讨了具有一般数量组分的O(2)对称多粒子非互易耦合系统中的普适相变与动力学，系统揭示了多组分非互易交互诱导的手性相等丰富时变相。",
+      "connection": "完美契合用户关于多组分ABP（快慢粒子）以及非互易群体感应（Quorum Sensing）驱动的相分离、行波与振荡态的核心研究方向。"
+    },
+    {
+      "id": "biorxiv-2026.12.14.773809",
+      "title": "Mechanical memory and locally-aligned polar suppression generate self-organised aggregate elongation",
+      "authors": "Wei, J. et al.",
+      "year": 2026,
+      "venue": "bioRxiv (developmental biology)",
+      "url": "https://doi.org/10.64898/2026.12.14.773809",
+      "date_added": "2026-12-29",
+      "category": "biophysics",
+      "cluster": "Biophysics (Phys-Relevant)",
+      "score": 92,
+      "tags": [
+        "细胞集群运动",
+        "机械记忆",
+        "极性抑制",
+        "自组织伸长"
+      ],
+      "summary": "通过最小粒子模型研究了双极机械反应性（BMR）与局部对齐极性抑制（PCP）如何通过瞬时细胞间相互作用驱动无外加轴向约束的自组织细胞聚集体伸长。",
+      "connection": "严格满足反纯生物过滤铁律，提供了具有物理定量建模与局部邻居接触响应特征的真实细胞集群形态发生机制，完美对应二元ABP的局部响应规则。"
+    },
+    {
+      "id": "2611.34244v1",
+      "title": "Patterns and correlations in time-reversal symmetry breaking",
+      "authors": "Ido Patish et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2611.34244v1",
+      "date_added": "2026-12-29",
+      "category": "physics_hotspots",
+      "cluster": "Other Physics Hotspots",
+      "score": 91,
+      "tags": [
+        "时间反演对称性破缺",
+        "局部熵产生率",
+        "空间关联",
+        "非平衡相变"
+      ],
+      "summary": "提出将局部熵产生率作为时空场来描述扩展均匀非平衡系统，发现该场在接近非平衡相变时会展现出具有特定生长标度律的空间关联。",
+      "connection": "为用户在软物质与活性物质中研究非平衡相变（如MIPS、行波与吸收态相变）提供了强有力的局域热力学观测量和标度分析工具。"
     }
   ],
   "edges": [
@@ -946,6 +1046,26 @@
       "source": "W7215124481",
       "target": "W7225157018",
       "label": "都利用磁性或纳米粒子在局域相互作用下的协同效应进行靶向重组"
+    },
+    {
+      "source": "2612.37063v1",
+      "target": "W7161729965",
+      "label": "两者均研究局部对齐与定向机制对活性系统集体态的影响"
+    },
+    {
+      "source": "2612.34792v1",
+      "target": "W7116737857",
+      "label": "两者的非平衡催化及空间自组织机制高度相关"
+    },
+    {
+      "source": "2507.16763v2",
+      "target": "W7116737857",
+      "label": "二者均涉及多组分或合成空间斑图的非互易相互作用背景"
+    },
+    {
+      "source": "biorxiv-2026.12.14.773809",
+      "target": "biorxiv-2026.12.14.772600",
+      "label": "二者均探讨微环境或细胞黏附响应导致的组织形态发生与斑图"
     }
   ]
 }
