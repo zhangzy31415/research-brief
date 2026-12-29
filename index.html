@@ -6,66 +6,213 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>我的科研简报站</title>
   <style>
-    :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --border:#334155; }
+    :root {
+      --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+      --accent:#38bdf8; --border:#334155; --green:#10b981; --danger:#ef4444;
+    }
     * { box-sizing:border-box; }
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
     header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; padding:12px 18px; border-bottom:1px solid var(--border); gap:10px; }
     header h1 { margin:0; font-size:1.1rem; }
-    .tabs { display:flex; gap:8px; }
-    .btn { background:var(--card); color:var(--text); border:1px solid var(--border); padding:6px 12px; border-radius:8px; cursor:pointer; font-size:0.9rem; text-decoration:none; }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; }
+    .btn { background:var(--card); color:var(--text); border:1px solid var(--border); padding:6px 12px; border-radius:8px; cursor:pointer; font-size:0.88rem; text-decoration:none; transition:all .15s; }
     .btn.active, .btn:hover { border-color:var(--accent); color:var(--accent); }
-    main { max-width:1280px; margin:0 auto; padding:16px; }
-    .grid { display:grid; grid-template-columns:1.2fr 1fr; gap:16px; }
-    @media (max-width: 820px) { .grid { grid-template-columns:1fr; } }
+    .btn-pin { background:#0ea5e918; border-color:#0ea5e966; color:#7dd3fc; font-size:0.82rem; padding:4px 10px; }
+    .btn-pin.pinned { background:#10b98122; border-color:#10b98188; color:#6ee7b7; }
+    main { max-width:1320px; margin:0 auto; padding:16px; }
+    .grid { display:grid; grid-template-columns:1.35fr 1fr; gap:16px; }
+    @media (max-width: 900px) { .grid { grid-template-columns:1fr; } }
     .panel { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; }
-    .paper-card { border:1px solid var(--border); border-radius:10px; padding:14px; margin-bottom:12px; cursor:pointer; transition:border-color .15s; }
+    .paper-card { border:1px solid var(--border); border-radius:10px; padding:14px; margin-bottom:12px; transition:border-color .15s; background:var(--card); }
     .paper-card:hover { border-color:var(--accent); }
-    .meta { font-size:0.82rem; color:var(--muted); margin:4px 0 8px; }
-    .tag { display:inline-block; background:#0ea5e922; color:var(--accent); padding:2px 8px; border-radius:999px; font-size:0.75rem; margin-right:6px; }
-    .ai-box { background:#0f172a; border-left:3px solid var(--accent); padding:10px 12px; border-radius:6px; margin-top:8px; font-size:0.9rem; line-height:1.5; }
-    svg { width:100%; height:480px; background:#0b1220; border-radius:10px; display:block; }
-    .hidden { display:none; }
+    .card-top { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap; }
+    .card-actions { display:flex; align-items:center; gap:8px; flex-shrink:0; }
+    .meta { font-size:0.82rem; color:var(--muted); margin:6px 0 8px; }
+    .tag { display:inline-block; background:#0ea5e922; color:var(--accent); padding:2px 8px; border-radius:999px; font-size:0.75rem; margin:0 6px 4px 0; }
+    .tag-cat { background:#8b5cf626; color:#c4b5fd; }
+    .tag-cluster { background:#10b98122; color:#6ee7b7; }
+    .ai-box { background:#0f172a; border-left:3px solid var(--accent); padding:10px 12px; border-radius:6px; margin-top:8px; font-size:0.9rem; line-height:1.55; }
+    .filter-bar { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+    .pill { background:#0f172a; color:var(--muted); border:1px solid var(--border); padding:4px 10px; border-radius:999px; font-size:0.78rem; cursor:pointer; }
+    .pill.active { color:#fff; border-color:var(--accent); background:#0ea5e933; }
+    svg { width:100%; height:540px; background:#0b1220; border-radius:10px; display:block; }
+    .hidden { display:none !important; }
+    .toast { position:fixed; bottom:20px; right:20px; background:#1e293b; border:1px solid var(--accent); color:var(--text); padding:10px 16px; border-radius:8px; font-size:0.86rem; box-shadow:0 8px 24px #00000066; z-index:999; }
+    .modal-mask { position:fixed; inset:0; background:#00000088; display:flex; align-items:center; justify-content:center; z-index:1000; padding:16px; }
+    .modal { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; width:100%; max-width:460px; }
+    .modal input { width:100%; padding:8px 10px; margin:8px 0 12px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:var(--text); font-size:0.9rem; }
   </style>
 </head>
 <body>
   <header>
     <h1>🔬 我的科研简报站 <span id="updated" style="font-size:0.8rem;color:var(--muted);font-weight:normal;"></span></h1>
     <div class="tabs">
-      <button class="btn active" onclick="switchTab('brief', this)">今日简报</button>
-      <button class="btn" onclick="switchTab('graph', this)">文献关系网</button>
+      <button class="btn active" id="tab-btn-brief" onclick="switchTab('brief', this)">今日简报</button>
+      <button class="btn" id="tab-btn-graph" onclick="switchTab('graph', this)">文献关系网 <span id="net-count"></span></button>
       <a class="btn" id="edit-kw" target="_blank">管理关键词 ↗</a>
+      <button class="btn" onclick="openSettings()">⚙️ 同步设置</button>
     </div>
   </header>
 
   <main>
     <section id="tab-brief"></section>
+
     <section id="tab-graph" class="hidden">
       <div class="grid">
         <div class="panel">
-          <div style="font-size:0.85rem;color:var(--muted);margin-bottom:8px;">点击任意节点查看详情与 AI 联想（颜色越亮表示越新）</div>
-          <svg id="network" viewBox="0 0 600 480"></svg>
+          <div style="font-size:0.85rem;color:var(--muted);margin-bottom:8px;">
+            按主题聚类展示你已收藏的文献（点击上方标签可筛选聚类，点击节点查看详情）
+          </div>
+          <div class="filter-bar" id="cluster-filters"></div>
+          <svg id="network" viewBox="0 0 860 560"></svg>
         </div>
         <div class="panel" id="detail-panel">
-          <div style="color:var(--muted);">点击左侧节点查看文献详情。</div>
+          <div style="color:var(--muted);">点击左侧聚类节点查看文献详情。</div>
         </div>
       </div>
     </section>
   </main>
 
+  <div id="settings-modal" class="modal-mask hidden" onclick="if(event.target===this) closeSettings()">
+    <div class="modal">
+      <h3 style="margin-top:0;">⚙️ GitHub 关系网同步设置</h3>
+      <p style="font-size:0.84rem;color:var(--muted);line-height:1.5;">
+        填入仅限 <code>research-brief</code> 仓库 <strong>Contents: Read and write</strong> 权限的 Fine-grained Token。Token 仅保存在当前浏览器本地，用于把你勾选的「加入关系网」同步到 <code>data/pinned.json</code>。
+      </p>
+      <label style="font-size:0.82rem;color:var(--muted);">GitHub 仓库（owner/repo）</label>
+      <input id="gh-repo" placeholder="zhangzy31415/research-brief" />
+      <label style="font-size:0.82rem;color:var(--muted);">GitHub Personal Access Token</label>
+      <input id="gh-token" type="password" placeholder="github_pat_..." />
+      <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:8px;">
+        <button class="btn" onclick="closeSettings()">取消</button>
+        <button class="btn active" onclick="saveSettings()">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
   <script>
     let DB = { papers: [], edges: [] };
+    let PINNED = new Set();
+    let ACTIVE_CLUSTER = "ALL";
 
-    // 自动推算 GitHub 仓库编辑链接
-    (function setEditLink() {
-      const host = location.hostname;
-      if (host.endsWith(".github.io")) {
-        const user = host.split(".")[0];
-        const repo = location.pathname.split("/")[1] || "";
-        document.getElementById("edit-kw").href = `https://github.com/${user}/${repo}/edit/main/config/keywords.json`;
-      } else {
-        document.getElementById("edit-kw").href = "config/keywords.json";
+    const CLUSTER_COLORS = {
+      "Active Matter & ABP": "#38bdf8",
+      "MIPS & Phase Separation": "#a78bfa",
+      "Quorum Sensing & Non-Reciprocal": "#34d399",
+      "Waves, Oscillations & Patterns": "#fbbf24",
+      "Biophysics (Phys-Relevant)": "#f472b6",
+      "Other Physics Hotspots": "#fb7185",
+      "未分类": "#94a3b8"
+    };
+
+    const CAT_LABELS = {
+      "active_matter": "Active Matter",
+      "soft_matter_other": "软物质",
+      "biophysics": "生物物理",
+      "physics_hotspots": "物理热点"
+    };
+
+    function detectRepo() {
+      const saved = localStorage.getItem("rb_repo");
+      if (saved) return saved;
+      if (location.hostname.endsWith(".github.io")) {
+        const user = location.hostname.split(".")[0];
+        const repo = location.pathname.split("/")[1] || "research-brief";
+        return `${user}/${repo}`;
       }
+      return "zhangzy31415/research-brief";
+    }
+
+    (function setEditLink() {
+      const repoFull = detectRepo();
+      document.getElementById("edit-kw").href = `https://github.com/${repoFull}/edit/main/config/keywords.json`;
     })();
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add("hidden"), 2800);
+    }
+
+    function openSettings() {
+      document.getElementById("gh-repo").value = detectRepo();
+      document.getElementById("gh-token").value = localStorage.getItem("rb_token") || "";
+      document.getElementById("settings-modal").classList.remove("hidden");
+    }
+    function closeSettings() {
+      document.getElementById("settings-modal").classList.add("hidden");
+    }
+    function saveSettings() {
+      localStorage.setItem("rb_repo", document.getElementById("gh-repo").value.trim());
+      localStorage.setItem("rb_token", document.getElementById("gh-token").value.trim());
+      closeSettings();
+      showToast("同步设置已保存");
+    }
+
+    async function syncPinnedToGitHub() {
+      const token = localStorage.getItem("rb_token");
+      const repoFull = detectRepo();
+      localStorage.setItem("rb_pinned_cache", JSON.stringify([...PINNED]));
+
+      if (!token) {
+        showToast("已暂存到本地（配置「⚙️ 同步设置」后可跨设备同步并防自动清理）");
+        return;
+      }
+
+      const apiUrl = `https://api.github.com/repos/${repoFull}/contents/data/pinned.json`;
+      const headers = {
+        "Authorization": `Bearer ${token}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+
+      try {
+        let sha = null;
+        const getRes = await fetch(apiUrl, { headers });
+        if (getRes.ok) {
+          const fileData = await getRes.json();
+          sha = fileData.sha;
+        }
+        const contentStr = JSON.stringify([...PINNED], null, 2) + "\n";
+        const base64Content = btoa(unescape(encodeURIComponent(contentStr)));
+        const body = {
+          message: "chore: update pinned.json from web UI",
+          content: base64Content
+        };
+        if (sha) body.sha = sha;
+
+        const putRes = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(body) });
+        if (!putRes.ok) throw new Error(`HTTP ${putRes.status}`);
+        showToast("已同步到 GitHub (data/pinned.json)");
+      } catch (err) {
+        console.error(err);
+        showToast("同步失败，请检查 Token 权限或网络：" + err.message);
+      }
+    }
+
+    function togglePin(id, evt) {
+      if (evt) evt.stopPropagation();
+      if (PINNED.has(id)) {
+        PINNED.delete(id);
+      } else {
+        PINNED.add(id);
+      }
+      updateNetCount();
+      renderBrief();
+      if (!document.getElementById("tab-graph").classList.contains("hidden")) {
+        renderGraph();
+      }
+      syncPinnedToGitHub();
+    }
+
+    function updateNetCount() {
+      const validCount = DB.papers.filter(p => PINNED.has(p.id)).length;
+      document.getElementById("net-count").textContent = validCount ? `(${validCount})` : "";
+    }
 
     function switchTab(name, btn) {
       document.querySelectorAll(".tabs .btn").forEach(b => b.classList.remove("active"));
@@ -78,73 +225,173 @@
     function renderBrief() {
       const box = document.getElementById("tab-brief");
       const sorted = [...DB.papers].reverse();
-      box.innerHTML = sorted.map(p => `
-        <div class="paper-card" onclick="openInGraph('${p.id}')">
-          <div style="display:flex;justify-content:space-between;gap:8px;">
-            <strong>${p.title}</strong>
-            <span class="tag">相关度 ${p.score || 80}</span>
+      if (!sorted.length) {
+        box.innerHTML = `<div class="panel" style="color:var(--muted);">暂无推送论文。</div>`;
+        return;
+      }
+      box.innerHTML = sorted.map(p => {
+        const isPinned = PINNED.has(p.id);
+        const catLabel = CAT_LABELS[p.category] || "";
+        const clusterName = p.cluster || "未分类";
+        return `
+        <div class="paper-card">
+          <div class="card-top">
+            <div style="flex:1;min-width:220px;">
+              <a href="${p.url}" target="_blank" style="color:var(--text);text-decoration:none;font-weight:600;font-size:1rem;">${p.title} ↗</a>
+            </div>
+            <div class="card-actions">
+              <span class="tag">相关度 ${p.score || 80}</span>
+              <button class="btn btn-pin ${isPinned ? 'pinned' : ''}" onclick="togglePin('${p.id}', event)">
+                ${isPinned ? '✓ 已在关系网' : '+ 加入关系网'}
+              </button>
+            </div>
           </div>
           <div class="meta">${p.authors} · ${p.venue} (${p.year}) · 收录于 ${p.date_added}</div>
-          <div>${(p.tags || []).map(t => `<span class="tag">${t}</span>`).join("")}</div>
-          <p style="font-size:0.92rem;margin:8px 0;">${p.summary}</p>
+          <div>
+            ${catLabel ? `<span class="tag tag-cat">${catLabel}</span>` : ""}
+            <span class="tag tag-cluster">📁 ${clusterName}</span>
+            ${(p.tags || []).map(t => `<span class="tag">${t}</span>`).join("")}
+          </div>
+          <p style="font-size:0.92rem;margin:8px 0;line-height:1.5;">${p.summary}</p>
           <div class="ai-box"><strong>💡 与我课题的联想：</strong>${p.connection}</div>
         </div>
-      `).join("");
+      `}).join("");
     }
 
     function showDetail(p) {
-      const rels = DB.edges.filter(e => e.source === p.id || e.target === p.id);
+      const isPinned = PINNED.has(p.id);
+      const rels = DB.edges.filter(e =>
+        (e.source === p.id && PINNED.has(e.target)) ||
+        (e.target === p.id && PINNED.has(e.source))
+      );
       document.getElementById("detail-panel").innerHTML = `
-        <h3 style="margin-top:0;">${p.title}</h3>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+          <h3 style="margin-top:0;font-size:1.05rem;">${p.title}</h3>
+          <button class="btn btn-pin ${isPinned ? 'pinned' : ''}" onclick="togglePin('${p.id}', event); showDetail(DB.papers.find(x=>x.id==='${p.id}'))">
+            ${isPinned ? '✓ 已在关系网' : '+ 加入关系网'}
+          </button>
+        </div>
         <div class="meta">${p.authors} · ${p.venue} (${p.year})</div>
-        <div style="margin-bottom:10px;">${(p.tags || []).map(t => `<span class="tag">${t}</span>`).join("")}</div>
+        <div style="margin-bottom:10px;">
+          <span class="tag tag-cluster">📁 ${p.cluster || "未分类"}</span>
+          ${(p.tags || []).map(t => `<span class="tag">${t}</span>`).join("")}
+        </div>
         <p style="line-height:1.6;"><strong>摘要速览：</strong>${p.summary}</p>
         <div class="ai-box"><strong>💡 与我课题的联想：</strong><br/>${p.connection}</div>
         <p style="margin-top:12px;"><a class="btn" href="${p.url}" target="_blank">查看原文 ↗</a></p>
-        ${rels.length ? `<div style="margin-top:14px;font-size:0.85rem;color:var(--muted);"><strong>关联文献：</strong><ul>${rels.map(r => `<li>${r.label}</li>`).join("")}</ul></div>` : ""}
+        ${rels.length ? `<div style="margin-top:14px;font-size:0.85rem;color:var(--muted);"><strong>关系网内关联：</strong><ul>${rels.map(r => `<li>${r.label}</li>`).join("")}</ul></div>` : ""}
       `;
     }
 
-    function openInGraph(id) {
-      const btn = document.querySelectorAll(".tabs .btn")[1];
-      switchTab("graph", btn);
-      const p = DB.papers.find(x => x.id === id);
-      if (p) showDetail(p);
+    function setClusterFilter(name) {
+      ACTIVE_CLUSTER = name;
+      renderGraph();
     }
 
     function renderGraph() {
       const svg = document.getElementById("network");
-      const n = DB.papers.length;
-      const pos = {};
-      DB.papers.forEach((p, i) => {
-        const angle = (2 * Math.PI * i) / Math.max(n, 1);
-        const r = 160 + (i % 2) * 35;
-        pos[p.id] = { x: 300 + r * Math.cos(angle), y: 240 + r * Math.sin(angle) };
+      const filterBox = document.getElementById("cluster-filters");
+      const netPapers = DB.papers.filter(p => PINNED.has(p.id));
+
+      if (!netPapers.length) {
+        filterBox.innerHTML = "";
+        svg.innerHTML = `<text x="430" y="275" fill="#94a3b8" font-size="15" text-anchor="middle">关系网还是空的：请先在「今日简报」点击「+ 加入关系网」收藏感兴趣的论文</text>`;
+        return;
+      }
+
+      // 统计聚类
+      const groups = {};
+      netPapers.forEach(p => {
+        const c = p.cluster || "未分类";
+        if (!groups[c]) groups[c] = [];
+        groups[c].push(p);
       });
-      const lines = DB.edges.map(e => {
+      const clusterNames = Object.keys(groups);
+
+      // 渲染筛选按钮
+      filterBox.innerHTML = [
+        `<button class="pill ${ACTIVE_CLUSTER === 'ALL' ? 'active' : ''}" onclick="setClusterFilter('ALL')">全部 (${netPapers.length})</button>`,
+        ...clusterNames.map(c => {
+          const color = CLUSTER_COLORS[c] || "#94a3b8";
+          return `<button class="pill ${ACTIVE_CLUSTER === c ? 'active' : ''}" onclick="setClusterFilter('${c.replace(/'/g, "\\'")}')">
+            <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${color};margin-right:5px;"></span>${c} (${groups[c].length})
+          </button>`;
+        })
+      ].join("");
+
+      const visibleClusters = ACTIVE_CLUSTER === "ALL" ? clusterNames : clusterNames.filter(c => c === ACTIVE_CLUSTER);
+      const pos = {};
+      let halosSvg = "";
+
+      // 为每个聚类分配空间中心（3x2 网格或居中）
+      const cols = visibleClusters.length === 1 ? 1 : (visibleClusters.length <= 2 ? 2 : 3);
+      const rows = Math.ceil(visibleClusters.length / cols);
+      const cellW = 860 / cols;
+      const cellH = 560 / rows;
+
+      visibleClusters.forEach((cName, idx) => {
+        const col = idx % cols;
+        const row = Math.floor(idx / cols);
+        const cx = cellW * (col + 0.5);
+        const cy = cellH * (row + 0.5);
+        const items = groups[cName];
+        const color = CLUSTER_COLORS[cName] || "#94a3b8";
+        const haloR = visibleClusters.length === 1 ? 190 : Math.min(cellW, cellH) * 0.4;
+
+        halosSvg += `
+          <circle cx="${cx}" cy="${cy}" r="${haloR}" fill="${color}" fill-opacity="0.07" stroke="${color}" stroke-opacity="0.35" stroke-dasharray="5 4" />
+          <text x="${cx}" y="${cy - haloR + 18}" fill="${color}" font-size="12" font-weight="600" text-anchor="middle">${cName}</text>
+        `;
+
+        items.forEach((p, i) => {
+          if (items.length === 1) {
+            pos[p.id] = { x: cx, y: cy + 6, color, p };
+          } else {
+            const angle = (2 * Math.PI * i) / items.length - Math.PI / 2;
+            const r = Math.min(haloR - 34, 38 + items.length * 6);
+            pos[p.id] = { x: cx + r * Math.cos(angle), y: cy + 8 + r * Math.sin(angle), color, p };
+          }
+        });
+      });
+
+      const linesSvg = DB.edges.map(e => {
         const a = pos[e.source], b = pos[e.target];
-        return (a && b) ? `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#475569" stroke-width="1.5" />` : "";
+        return (a && b) ? `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#64748b" stroke-opacity="0.6" stroke-width="1.5" />` : "";
       }).join("");
-      const nodes = DB.papers.map((p, i) => {
-        const { x, y } = pos[p.id];
-        const color = i === n - 1 ? "#38bdf8" : "#64748b";
+
+      const nodesSvg = Object.values(pos).map(({ x, y, color, p }) => {
         const shortName = (p.authors || "").split(" ")[0] + ", " + p.year;
-        return `<g style="cursor:pointer" onclick="showDetail(DB.papers[${i}])">
-          <circle cx="${x}" cy="${y}" r="14" fill="${color}" stroke="#e2e8f0" stroke-width="1.5" />
-          <text x="${x}" y="${y + 28}" fill="#cbd5e1" font-size="11" text-anchor="middle">${shortName}</text>
+        const idxInDb = DB.papers.findIndex(item => item.id === p.id);
+        return `<g style="cursor:pointer" onclick="showDetail(DB.papers[${idxInDb}])">
+          <circle cx="${x}" cy="${y}" r="13" fill="${color}" stroke="#f8fafc" stroke-width="1.5" />
+          <text x="${x}" y="${y + 25}" fill="#cbd5e1" font-size="10.5" text-anchor="middle">${shortName}</text>
         </g>`;
       }).join("");
-      svg.innerHTML = lines + nodes;
+
+      svg.innerHTML = halosSvg + linesSvg + nodesSvg;
+      if (netPapers.length) showDetail(netPapers[netPapers.length - 1]);
     }
 
-    fetch("data/papers.json?t=" + Date.now())
-      .then(r => r.json())
-      .then(data => {
-        DB = data;
-        document.getElementById("updated").textContent = "更新于 " + (data.updated_at || "");
-        renderBrief();
-        if (DB.papers.length) showDetail(DB.papers[DB.papers.length - 1]);
-      });
+    async function init() {
+      const [papersRes, pinnedRes] = await Promise.all([
+        fetch("data/papers.json?t=" + Date.now()),
+        fetch("data/pinned.json?t=" + Date.now()).catch(() => null)
+      ]);
+      DB = await papersRes.json();
+      let remotePinned = [];
+      if (pinnedRes && pinnedRes.ok) {
+        remotePinned = await pinnedRes.json();
+      } else {
+        const cached = localStorage.getItem("rb_pinned_cache");
+        if (cached) remotePinned = JSON.parse(cached);
+      }
+      PINNED = new Set(remotePinned);
+      document.getElementById("updated").textContent = "更新于 " + (DB.updated_at || "");
+      updateNetCount();
+      renderBrief();
+    }
+
+    init();
   </script>
 </body>
 </html>
