@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -749,6 +749,106 @@
       ],
       "summary": "提出将局部熵产生率作为时空场来描述扩展均匀非平衡系统，发现该场在接近非平衡相变时会展现出具有特定生长标度律的空间关联。",
       "connection": "为用户在软物质与活性物质中研究非平衡相变（如MIPS、行波与吸收态相变）提供了强有力的局域热力学观测量和标度分析工具。"
+    },
+    {
+      "id": "2612.20053v1",
+      "title": "Multisensory decision-making drives distinct aggregations in Paramecium: New collective phenomena and dynamics",
+      "authors": "Chaoyi Wei et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.20053v1",
+      "date_added": "2026-12-30",
+      "category": "active_matter",
+      "cluster": "Active Matter & ABP",
+      "score": 96,
+      "tags": [
+        "生物实验依据",
+        "主动感知",
+        "集体行为",
+        "Paramecium"
+      ],
+      "summary": "结合实验与模拟研究了草履虫通过化学趋向、负趋重和避障反应等多感觉决策驱动的竖直“冰柱”状集体聚集现象，建立了考虑真实环境采样与信号决策的主动传感-运动模型。",
+      "connection": "完美契合档案中对‘生物领域现实依据’和‘局部邻居感知/接触触发 + 运动状态或表型切换’的迫切需求，为二元 ABP 及局部感知机制提供了极佳的真实微观生物学范例。"
+    },
+    {
+      "id": "2612.13672v1",
+      "title": "Collective ordering regulates escape in confined active systems",
+      "authors": "Ludivine Sanchez Arias et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.13672v1",
+      "date_added": "2026-12-30",
+      "category": "active_matter",
+      "cluster": "MIPS & Phase Separation",
+      "score": 95,
+      "tags": [
+        "MIPS",
+        "相分离",
+        "约束逃逸",
+        "集体动力学"
+      ],
+      "summary": "研究了微 swimmer 在受限球形域及窄孔中的逃逸动力学，发现细胞间相互作用诱导产生 MIPS 凝聚相，其连续非平衡蒸发驱动了非指数的逃逸动力学。",
+      "connection": "直接呼应用户核心方向中的 MIPS 与相分离，为研究活性粒子在受限空间或非平衡聚集态下的局域动力学提供了重要的理论与模拟支撑。"
+    },
+    {
+      "id": "2509.21347v1",
+      "title": "Non-reciprocal coalescence-breakup dynamics in concentrated emulsions",
+      "authors": "Ivan Girotto et al.",
+      "year": 2025,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2509.21347v1",
+      "date_added": "2026-12-30",
+      "category": "soft_matter_other",
+      "cluster": "Quorum Sensing & Non-Reciprocal",
+      "score": 93,
+      "tags": [
+        "非互易性",
+        "乳液动力学",
+        "相反转",
+        "动力学相变"
+      ],
+      "summary": "通过实验与数值模拟揭示了高浓度受限乳液在剪切下发生灾难性相反转时的非互易聚结-破裂动力学，展现出类似动力学相变的行为。",
+      "connection": "与非互易系统及多组分相分离动力学紧密相连，可为非互易群感效应（Non-reciprocal QS）及软物质相变提供重要的跨学科流体力学机制。"
+    },
+    {
+      "id": "2612.19905v1",
+      "title": "Software prefetch optimization for event-driven molecular dynamics of hard particles",
+      "authors": "Nobuaki Murase et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.19905v1",
+      "date_added": "2026-12-30",
+      "category": "biophysics",
+      "cluster": "Biophysics (Phys-Relevant)",
+      "score": 90,
+      "tags": [
+        "硬粒子系统",
+        "事件驱动分子动力学",
+        "多体计算物理",
+        "记忆与预取优化"
+      ],
+      "summary": "针对硬粒子（活性物质与颗粒流）事件驱动分子动力学（EDMD）中因不规则访存导致的性能瓶颈，提出了多级软件预取管线优化方案。",
+      "connection": "虽然属于计算物理与算法底层，但由于用户日常需要大量进行硬粒子、二元 ABP 及密集相分离的大规模数值模拟，该技术对突破大体系动力学模拟瓶颈具有极强的物理强相关方法学支撑。"
+    },
+    {
+      "id": "2605.16368v2",
+      "title": "A Unified Critical Scaling Theory for Macroscopic Lightning and Quantum Avalanches: From Three-Dimensional Directed Percolation to Testable Predictions",
+      "authors": "Zhe Li",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2605.16368v2",
+      "date_added": "2026-12-30",
+      "category": "physics_hotspots",
+      "cluster": "Other Physics Hotspots",
+      "score": 92,
+      "tags": [
+        "非平衡统计物理",
+        "有向渗透",
+        "临界标度理论",
+        "空间分形"
+      ],
+      "summary": "通过将宏观闪电与量子超导体磁通雪崩映射到同一三维反应-扩散-平流方程，证明二者属于三维有向渗透（3D-DP）泛函临界普适类，并给出普适临界指数。",
+      "connection": "为理解非平衡相变、吸收态相变及空间局域涨落提供了坚实的统计物理普适类框架，与非平衡活性物质的相变边界研究高度相关。"
     }
   ],
   "edges": [
@@ -1066,6 +1166,26 @@
       "source": "biorxiv-2026.12.14.773809",
       "target": "biorxiv-2026.12.14.772600",
       "label": "二者均探讨微环境或细胞黏附响应导致的组织形态发生与斑图"
+    },
+    {
+      "source": "2612.20053v1",
+      "target": "W7167600492",
+      "label": "两者均提供主动微流体/微生物集体聚集与局部感知的生物实验依据"
+    },
+    {
+      "source": "2612.13672v1",
+      "target": "2612.37063v1",
+      "label": "均探讨了极性活性物质在异质或受限边界下的集体相变与动力学行为"
+    },
+    {
+      "source": "2509.21347v1",
+      "target": "seed-duan-2023",
+      "label": "两者均聚焦于非互易相互作用引发的非平衡动态斑图与相变行为"
+    },
+    {
+      "source": "2605.16368v2",
+      "target": "2611.34244v1",
+      "label": "均从非平衡统计物理出发探讨空间关联与普适性动力学规律"
     }
   ]
 }
