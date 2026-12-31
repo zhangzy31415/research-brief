@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -849,6 +849,86 @@
       ],
       "summary": "通过将宏观闪电与量子超导体磁通雪崩映射到同一三维反应-扩散-平流方程，证明二者属于三维有向渗透（3D-DP）泛函临界普适类，并给出普适临界指数。",
       "connection": "为理解非平衡相变、吸收态相变及空间局域涨落提供了坚实的统计物理普适类框架，与非平衡活性物质的相变边界研究高度相关。"
+    },
+    {
+      "id": "2612.47090v1",
+      "title": "Transport of a droplet enclosing active particles",
+      "authors": "Javier Diaz et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.47090v1",
+      "date_added": "2026-12-31",
+      "category": "active_matter",
+      "cluster": "Active Matter & ABP",
+      "score": 95,
+      "tags": [
+        "Active Brownian Particles",
+        "相分离",
+        "软边界应力",
+        "集体极化"
+      ],
+      "summary": "通过结合相场法与活性布朗粒子模型，研究了封装在液滴内的小颗粒如何通过应力传递导致软边界形变及液滴的主动推进，揭示了微观活性粒子如何集体涌现出宏观ABP的动力学行为。",
+      "connection": "直接对应用户研究档案中的 ABP 系统与空间受限下的集体动力学，为多组分 ABP 在包埋或局域受限条件下的相分离与集体迁移提供了全新的混合数值模拟与理论框架。"
+    },
+    {
+      "id": "2612.26635v1",
+      "title": "Bose-Einstein-like condensation of fuel-limited swimmers in random landscapes",
+      "authors": "Jonas Berx et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.26635v1",
+      "date_added": "2026-12-31",
+      "category": "active_matter",
+      "cluster": "MIPS & Phase Separation",
+      "score": 93,
+      "tags": [
+        "燃料限制",
+        "相变凝聚",
+        "扩散边界",
+        "无序景观"
+      ],
+      "summary": "研究了共享燃料源下催化活性泳动粒子的凝聚相变，发现在密度超过临界值时集体扩散率消失，从而在无序景观和全局势阱中产生类似玻色-爱因斯坦凝聚的相分离与粒子团聚现象。",
+      "connection": "直接呼应用户档案中关于 MIPS 与多组分 ABP 密度选择、局域粒子积累及相分离的物理机制，燃料限制与局域饱和效应为理解非平衡相变提供了新颖的理论视角。"
+    },
+    {
+      "id": "2503.14384v3",
+      "title": "Critical scaling in one-dimensional non-reciprocal matter",
+      "authors": "Shuoguang Liu et al.",
+      "year": 2025,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2503.14384v3",
+      "date_added": "2026-12-31",
+      "category": "soft_matter_other",
+      "cluster": "Quorum Sensing & Non-Reciprocal",
+      "score": 94,
+      "tags": [
+        "非互易物质",
+        "动力学标度律",
+        "例外点",
+        "临界现象"
+      ],
+      "summary": "在含随机噪声的一维非互易 O(2) 对称系统中推导了超越传统平衡态的新型非平衡临界标度律，阐明了非互易相互作用在例外点（CEP）附近诱导出的丰富动力学相变。",
+      "connection": "完美契合用户档案中对非互易群体感应（Non-reciprocal Quorum Sensing）与集体动态相分离的研究，为非互易耦合导致的行波和振荡态提供了普适的统计物理标度理论。"
+    },
+    {
+      "id": "2611.30044v1",
+      "title": "The response field approach to path integral control",
+      "authors": "George Stamatescu",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2611.30044v1",
+      "date_added": "2026-12-31",
+      "category": "physics_hotspots",
+      "cluster": "Other Physics Hotspots",
+      "score": 91,
+      "tags": [
+        "路径积分控制",
+        "响应场形式论",
+        "非平衡统计物理",
+        "最优控制"
+      ],
+      "summary": "在非平衡场论的响应场形式论框架下研究了非线性路径积分控制问题，揭示了几何伴随过程与非平衡响应场在最优控制设定下的深刻对偶与非因果对应关系。",
+      "connection": "为用户研究非平衡态下主动粒子的路径权重、涨落定理及轨迹统计提供了高级的场论分析工具，有助于从泛函路径积分角度深化对多组分 ABP 动力学响应的理解。"
     }
   ],
   "edges": [
@@ -1186,6 +1266,36 @@
       "source": "2605.16368v2",
       "target": "2611.34244v1",
       "label": "均从非平衡统计物理出发探讨空间关联与普适性动力学规律"
+    },
+    {
+      "source": "2612.47090v1",
+      "target": "seed-bauerle-2018",
+      "label": "两者均涉及活性粒子在局域受限或群感规则下的自组织动力学"
+    },
+    {
+      "source": "2612.47090v1",
+      "target": "W7214007183",
+      "label": "均探讨了软边界、液滴与活性流体之间的动力学耦合"
+    },
+    {
+      "source": "2612.26635v1",
+      "target": "seed-bauerle-2018",
+      "label": "都涉及活性粒子由于局域状态改变或供应限制导致的宏观相分离/凝聚"
+    },
+    {
+      "source": "2612.26635v1",
+      "target": "2612.34792v1",
+      "label": "均探讨了热力学耗散与非平衡活性体系的状态选择机制"
+    },
+    {
+      "source": "2503.14384v3",
+      "target": "seed-duan-2023",
+      "label": "两者均聚焦于非互易相互作用激发的动态斑图与相变行为"
+    },
+    {
+      "source": "2611.30044v1",
+      "target": "2611.34244v1",
+      "label": "均利用非平衡统计物理场论方法探讨时间反演与涨落关联"
     }
   ]
 }
