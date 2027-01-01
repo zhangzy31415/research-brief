@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -929,6 +929,106 @@
       ],
       "summary": "在非平衡场论的响应场形式论框架下研究了非线性路径积分控制问题，揭示了几何伴随过程与非平衡响应场在最优控制设定下的深刻对偶与非因果对应关系。",
       "connection": "为用户研究非平衡态下主动粒子的路径权重、涨落定理及轨迹统计提供了高级的场论分析工具，有助于从泛函路径积分角度深化对多组分 ABP 动力学响应的理解。"
+    },
+    {
+      "id": "2612.18278v1",
+      "title": "On the velocity autocorrelation of interacting odd active particles",
+      "authors": "Erik Kalz et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.18278v1",
+      "date_added": "2027-01-01",
+      "category": "active_matter",
+      "cluster": "Active Matter & ABP",
+      "score": 98,
+      "tags": [
+        "活性布朗粒子",
+        "奇数迁移率",
+        "速度自相关",
+        "动力学方程"
+      ],
+      "summary": "通过第一性原理严格推导了包含奇数（反对称）迁移率的相互作用活性布朗粒子的速度自相关张量，揭示了其在接触事件中产生轨道旋转和非对角速度关联的双时间尺度物理机制。",
+      "connection": "直接拓展了标准二元 ABP 与非平衡输运的理论边界，奇数迁移率引入的反对称相互作用为团队研究多组分活性物质中的手性运动和集体轨道旋转提供了坚实的微观解析基础。"
+    },
+    {
+      "id": "2612.16937v1",
+      "title": "Dynamical Reciprocity Links Mechanical and Motility Responses in Ideal Active Baths",
+      "authors": "Chul-Ung Woo et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.16937v1",
+      "date_added": "2027-01-01",
+      "category": "active_matter",
+      "cluster": "Quorum Sensing & Non-Reciprocal",
+      "score": 95,
+      "tags": [
+        "动力学互易性",
+        " motility modulation",
+        "机械力学响应",
+        "非平衡涨落"
+      ],
+      "summary": "建立了均质理想活性浴中，运动能力调制导致的密度响应与机械力学强迫导致的纵向推进矩响应之间的精确动力学互易关系，定量连接了机械功转换与活性粒子输运。",
+      "connection": "对团队研究局部邻居感知（Inspection Paradox）和群感效应（Quorum Sensing）中“ motility 调制与机械相互作用的耦合”提供了强有力的理论支撑。"
+    },
+    {
+      "id": "2406.05957v3",
+      "title": "Photoinduced non-reciprocal magnetism",
+      "authors": "Ryo Hanai et al.",
+      "year": 2024,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2406.05957v3",
+      "date_added": "2027-01-01",
+      "category": "soft_matter_other",
+      "cluster": "Quorum Sensing & Non-Reciprocal",
+      "score": 96,
+      "tags": [
+        "光诱导",
+        "非互易磁性",
+        "耗散工程",
+        "追逐与逃逸动力学"
+      ],
+      "summary": "提出了一种基于耗散工程的光诱导非互易相互作用协议，在磁性金属等固态平台中实现了作用-反作用对称性的破坏，并诱导出了“追逐与逃逸”等无平衡态对应物的集体动力学行为。",
+      "connection": "非互易相互作用和“追逐-逃逸”动力学与课题组研究的非互易 Quorum Sensing、行波及非平衡相变的核心物理思想完美契合。"
+    },
+    {
+      "id": "2512.06839v2",
+      "title": "Free energy dissipation and a decomposition of general jump diffusions on $\\mathbb{R}^n$ without detailed balance",
+      "authors": "Shuyuan Fan et al.",
+      "year": 2025,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2512.06839v2",
+      "date_added": "2027-01-01",
+      "category": "biophysics",
+      "cluster": "Biophysics (Phys-Relevant)",
+      "score": 94,
+      "tags": [
+        "跳跃扩散",
+        "自由能耗散",
+        "细致平衡破坏",
+        "细胞内输运"
+      ],
+      "summary": "分析了结合布朗噪声与泊松噪声的非局域跳跃扩散动力学的热力学结构，推导了自由能耗散的全微分公式，并将生成元分解为可逆的对称扇区和产生环流的反对称扇区。",
+      "connection": "符合反纯生物过滤铁律，其对非局域跳跃过程和细致平衡破坏的严格热力学处理，为模拟生物系统中由化学反应或偶发接触触发的非平衡胞内输运与相分离提供了严谨的物理建模框架。"
+    },
+    {
+      "id": "2509.22649v2",
+      "title": "Toward a Physics of Deep Learning and Brains",
+      "authors": "Arsham Ghavasieh et al.",
+      "year": 2025,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2509.22649v2",
+      "date_added": "2027-01-01",
+      "category": "physics_hotspots",
+      "cluster": "Other Physics Hotspots",
+      "score": 95,
+      "tags": [
+        "神经元雪崩",
+        "非平衡统计物理",
+        "准临界区",
+        "最大敏感性"
+      ],
+      "summary": "证明了描述活体大脑中神经元雪崩的方程同样适用于深度神经网络中的活动级联，发现系统通过在吸收相和活性相之间维持准临界状态（quasi-critical regime）来实现最优学习。",
+      "connection": "从非平衡统计物理的吸收态相变与临界动力学角度，为团队正在探索的活性物质吸收态动力学、相分离临界现象及集体信息处理提供了跨学科的深刻物理类比。"
     }
   ],
   "edges": [
@@ -1296,6 +1396,26 @@
       "source": "2611.30044v1",
       "target": "2611.34244v1",
       "label": "均利用非平衡统计物理场论方法探讨时间反演与涨落关联"
+    },
+    {
+      "source": "2612.18278v1",
+      "target": "2612.37063v1",
+      "label": "两者均从微观对称性破缺与非平衡响应出发，研究活性物质的动力学异常"
+    },
+    {
+      "source": "2612.16937v1",
+      "target": "seed-bauerle-2018",
+      "label": "两篇均探讨基于感知与状态调节的活性粒子自组织与集体响应机制"
+    },
+    {
+      "source": "2406.05957v3",
+      "target": "seed-duan-2023",
+      "label": "两者均聚焦于非互易相互作用引发的非平衡动力学与斑图演化"
+    },
+    {
+      "source": "2512.06839v2",
+      "target": "2611.34244v1",
+      "label": "均通过非平衡统计物理工具研究时间反演对称性破缺与局域熵产生机制"
     }
   ]
 }
