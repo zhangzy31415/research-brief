@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "papers": [
     {
       "id": "seed-bauerle-2018",
@@ -1029,6 +1029,106 @@
       ],
       "summary": "证明了描述活体大脑中神经元雪崩的方程同样适用于深度神经网络中的活动级联，发现系统通过在吸收相和活性相之间维持准临界状态（quasi-critical regime）来实现最优学习。",
       "connection": "从非平衡统计物理的吸收态相变与临界动力学角度，为团队正在探索的活性物质吸收态动力学、相分离临界现象及集体信息处理提供了跨学科的深刻物理类比。"
+    },
+    {
+      "id": "2612.50138v1",
+      "title": "Phase Separation of Active Particle Systems in the Presence of Static and Dynamic Obstacles",
+      "authors": "Mohit Anand Madhesia et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50138v1",
+      "date_added": "2027-01-02",
+      "category": "active_matter",
+      "cluster": "Active Matter & ABP",
+      "score": 95,
+      "tags": [
+        "活性物质",
+        "MIPS",
+        "空间异质性",
+        "障碍物诱导"
+      ],
+      "summary": "研究了单个静态障碍物对自驱动粒子体系运动诱导相分离（MIPS）的影响，发现障碍物能够作为异质成核点，在更低体积分数和更高Peclet数下诱导密相与稀相共存，且密相在移除障碍物后仍呈亚稳态生存。",
+      "connection": "与用户的Binary ABP及MIPS相分离核心研究紧密相关，探究了局部几何异质性（障碍物）对集体动力学和局域相态选择的触发机制。"
+    },
+    {
+      "id": "2612.28595v1",
+      "title": "Active particles in a flat channel with soft obstacles manifest a finite current and anomalous diffusion",
+      "authors": "Ankit Gupta Rahul Sinha et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.28595v1",
+      "date_added": "2027-01-02",
+      "category": "active_matter",
+      "cluster": "Active Matter & ABP",
+      "score": 92,
+      "tags": [
+        "活性布朗粒子",
+        "多孔介质",
+        "软障碍物",
+        "反常扩散"
+      ],
+      "summary": "研究了非相互作用活性布朗粒子（ABP）在含随机软障碍物2D平道中的传输特性，发现平均速度对障碍物刚度呈现非单调依赖，刚度控制了从扩散到空间捕获及反常扩散的转变。",
+      "connection": "为用户的Binary ABP在复杂环境或受限空间中的动力学输运提供了重要的对照模型，尤其是邻居感知与软边界交互的物理图像。"
+    },
+    {
+      "id": "2612.34459v1",
+      "title": "From Marangoni swimmers to chemically fueled gels: Nonequilibrium thermodynamics of open chemomechanical systems",
+      "authors": "Florian Voss et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2612.34459v1",
+      "date_added": "2027-01-02",
+      "category": "soft_matter_other",
+      "cluster": "Quorum Sensing & Non-Reciprocal",
+      "score": 94,
+      "tags": [
+        "非平衡热力学",
+        "开放化学机械系统",
+        "Onsager变分原理",
+        "活性物质"
+      ],
+      "summary": "建立了一个针对开放化学机械系统的非平衡热力学框架，结合Onsager变分原理，将局域细致平衡的化学反应与表面张力、弹性及水动力流等机械效应统一起来，导出了熵产生率和热力学势。",
+      "connection": "为用户研究多组分ABP、化学耦合及非互易群感效应（Quorum Sensing）背后的非平衡热力学本质和耗散机制提供了严格的理论支撑。"
+    },
+    {
+      "id": "biorxiv-2026.12.15.774365",
+      "title": "DNA Secondary Structure as a Determinant of Protein--DNA Co-Condensate Material Properties",
+      "authors": "Mudiyanselage, H. E. et al.",
+      "year": 2027,
+      "venue": "bioRxiv (biophysics)",
+      "url": "https://doi.org/10.64898/2026.12.15.774365",
+      "date_added": "2027-01-02",
+      "category": "biophysics",
+      "cluster": "Biophysics (Phys-Relevant)",
+      "score": 93,
+      "tags": [
+        "蛋白质-DNA共凝聚物",
+        "DNA二级结构",
+        "材料相变",
+        "软物质物理"
+      ],
+      "summary": "通过设计具有特定二级结构（如发卡、G-四分体等）的DNA序列，研究了其如何决定与精蛋白共凝聚物的相态并调节其材料物理性质。",
+      "connection": "属于强物理相关的生物物理相分离范畴，通过定量设计核酸构象调控宏观凝聚物弹性与相转变，与用户的MIPS及生物大分子相分离背景高度吻合。"
+    },
+    {
+      "id": "2604.04154v1",
+      "title": "Non-Equilibrium Stochastic Dynamics as a Unified Framework for Insight and Repetitive Learning: A Kramers Escape Approach to Continual Learning",
+      "authors": "Gunn Kim",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "http://arxiv.org/abs/2604.04154v1",
+      "date_added": "2027-01-02",
+      "category": "physics_hotspots",
+      "cluster": "Other Physics Hotspots",
+      "score": 91,
+      "tags": [
+        "非平衡统计物理",
+        "Langevin动力学",
+        "Fokker-Planck方程",
+        "Kramers逃逸率"
+      ],
+      "summary": "利用非平衡统计物理中的Langevin动力学和双势阱能量景观，建立了统一描述神经网络学习中稳定-可塑性矛盾及亚稳态间Kramers逃逸的物理模型。",
+      "connection": "其基于Fokker-Planck方程和非平衡势垒跃迁的处理方式，与用户在研究活性物质吸收态、噪声驱动相变及动力学开关时的统计物理方法完全相通。"
     }
   ],
   "edges": [
@@ -1416,6 +1516,36 @@
       "source": "2512.06839v2",
       "target": "2611.34244v1",
       "label": "均通过非平衡统计物理工具研究时间反演对称性破缺与局域熵产生机制"
+    },
+    {
+      "source": "2612.50138v1",
+      "target": "2612.37063v1",
+      "label": "两者均探讨了活性物质体系中由标量或结构异质性引起的相与缺陷行为"
+    },
+    {
+      "source": "2612.50138v1",
+      "target": "W7167600492",
+      "label": "关联了微观局部障碍物或边界对主动粒子聚集的诱导作用"
+    },
+    {
+      "source": "2612.28595v1",
+      "target": "2612.37063v1",
+      "label": "研究了异质环境对极性活性物质动力学的影响"
+    },
+    {
+      "source": "2612.34459v1",
+      "target": "2612.34792v1",
+      "label": "两者均关注化学耦合与非平衡热力学在活性系统中的表现"
+    },
+    {
+      "source": "biorxiv-2026.12.15.774365",
+      "target": "W7214007183",
+      "label": "均涉及软物质体系中化学/构象特异性驱动的微观相分离机制"
+    },
+    {
+      "source": "2604.04154v1",
+      "target": "2611.34244v1",
+      "label": "均利用非平衡统计物理与空间/状态演化方程分析系统动力学"
     }
   ]
 }
